@@ -107,11 +107,35 @@ def load_all():
 
     # headline: among scorecard>=8, % with >=1 high/crit vuln dep OR dep scorecard<4
     hi = proj[proj['scorecard_agg'] >= 8]
+    n_vuln = int((hi['n_vuln_deps_high_crit'] > 0).sum())
+    n_weak = int((hi['min_dep_scorecard'].notna() & (hi['min_dep_scorecard'] < 4)).sum())
     risky = hi[(hi['n_vuln_deps_high_crit'] > 0) |
                ((hi['min_dep_scorecard'].notna()) & (hi['min_dep_scorecard'] < 4))]
     headline = {'n_high_projects': len(hi),
                 'n_with_inherited_risk': len(risky),
-                'pct': (len(risky)/len(hi)*100) if len(hi) else np.nan}
+                'pct': (len(risky)/len(hi)*100) if len(hi) else np.nan,
+                'n_with_high_crit_vuln_dep': n_vuln,
+                'pct_with_high_crit_vuln_dep': n_vuln/len(hi)*100 if len(hi) else np.nan,
+                'n_with_dep_scorecard_below_4': n_weak,
+                'pct_with_dep_scorecard_below_4': n_weak/len(hi)*100 if len(hi) else np.nan}
+
+    # partial spearman: residualize ranks on log(n_deps)
+    from scipy.stats import rankdata
+    def _resid(a, b):
+        A = np.vstack([np.ones(len(b)), b]).T
+        return a - A @ np.linalg.lstsq(A, a, rcond=None)[0]
+    for m in ['n_vuln_deps_high_crit', 'pct_deps_below_5', 'median_dep_scorecard']:
+        mask = sub[m].notna()
+        if mask.sum() >= 5:
+            rx = _resid(rankdata(sub.loc[mask, 'scorecard_agg']),
+                        rankdata(np.log(sub.loc[mask, 'n_deps'])))
+            ry = _resid(rankdata(sub.loc[mask, m]),
+                        rankdata(np.log(sub.loc[mask, 'n_deps'])))
+            rho, pv = spearmanr(rx, ry)
+            stat_rows.append({'metric': m + ' [partial|log n_deps]',
+                              'spearman_rho': rho, 'p_value': pv,
+                              'n': int(mask.sum())})
+    stats = pd.DataFrame(stat_rows)
 
     os.makedirs('results', exist_ok=True)
     proj.to_csv('results/projects.csv', index=False)

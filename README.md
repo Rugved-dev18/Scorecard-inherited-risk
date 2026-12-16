@@ -49,15 +49,42 @@ inherit risk from weak or vulnerable dependencies?
 
 ## Headline result
 
-<!-- RESULTS -->
+**100% of high-Scorecard projects (10/10 with aggregate >= 8) inherit
+dependency risk**: every one has at least one dependency with a Scorecard
+score < 4. On the vulnerability axis specifically, **40% (4/10)** have at
+least one dependency with a HIGH or CRITICAL OSV advisory at the pinned
+version — e.g. ag-grid/ag-grid (62 such deps), ag-grid/ag-charts (84),
+facebook/docusaurus (62, score 7.5), yeojz/otplib (4). Across all 30 projects,
+24/30 (80%) have >= 1 HIGH/CRITICAL vulnerable dependency, almost all of them
+transitive.
 
 ## Correlation table
 
-<!-- RESULTS -->
+Spearman rho between project Scorecard score and inherited-risk metrics
+(n = 30; partial = rank-residualized on log dependency count):
+
+| metric | rho | p | partial rho (\| log n_deps) | p |
+|---|---|---|---|---|
+| n vuln deps HIGH/CRIT | -0.541 | 0.002 | -0.594 | 0.0005 |
+| n vuln deps HIGH/CRIT (direct) | -0.308 | 0.098 | — | — |
+| n vuln deps HIGH/CRIT (transitive) | -0.545 | 0.002 | — | — |
+| min dep Scorecard | +0.321 | 0.084 | — | — |
+| median dep Scorecard | +0.438 | 0.016 | +0.394 | 0.031 |
+| % deps with Scorecard < 5 | -0.428 | 0.018 | -0.395 | 0.031 |
+| n deps (control) | -0.233 | 0.216 | — | — |
 
 ## Conclusion
 
-<!-- RESULTS -->
+Good project hygiene does not insulate a repo from its dependency tree.
+Scorecard scores correlate *negatively* with the number of HIGH/CRITICAL
+vulnerable dependencies (rho = -0.54, strengthening to -0.59 after
+controlling for dependency count) — better-scored projects do carry somewhat
+fewer vulnerable deps — yet **every** project scoring >= 8 still depends on
+at least one very weakly-maintained package (Scorecard < 4), and 40% ship at
+least one HIGH/CRITICAL advisory, overwhelmingly via transitive deps that
+project-level checks cannot see. Inherited risk is real, common, and mostly
+invisible to repo-level scorecards; it argues for dependency-level scoring
+(SCORECARD-for-deps / deps.dev / OSV) as a complement, not a substitute.
 
 ## Limitations
 

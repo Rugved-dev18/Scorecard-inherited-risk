@@ -1,0 +1,9 @@
+{
+ "n_high_projects": 10,
+ "n_with_inherited_risk": 10,
+ "pct": 100.0,
+ "n_with_high_crit_vuln_dep": 4,
+ "pct_with_high_crit_vuln_dep": 40.0,
+ "n_with_dep_scorecard_below_4": 10,
+ "pct_with_dep_scorecard_below_4": 100.0
+}

@@ -7,3 +7,4 @@ data/dep_scorecards/
 data/registry_cache/
 data/osv_cache/
 sc_test.json
+data/dep_repo_map.json

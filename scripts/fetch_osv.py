@@ -31,20 +31,56 @@ def cvss_severity(score_str):
     if s > 0: return 'LOW'
     return 'NONE'
 
+GH_SEV = {'CRITICAL': 'CRITICAL', 'HIGH': 'HIGH',
+          'MODERATE': 'MEDIUM', 'MEDIUM': 'MEDIUM',
+          'LOW': 'LOW'}
+
+def cvss3_base(vector):
+    """Compute CVSS v3.x base score from a vector string."""
+    if not vector or not vector.startswith('CVSS:3'):
+        return None
+    metrics = dict(kv.split(':') for kv in vector.split('/', 1)[1].split('/'))
+    try:
+        av = {'N': 0.85, 'A': 0.62, 'L': 0.55, 'P': 0.2}[metrics['AV']]
+        ac = {'L': 0.77, 'H': 0.44}[metrics['AC']]
+        ui = {'N': 0.85, 'R': 0.62}[metrics['UI']]
+        pr = {'N': 0.85, 'L': 0.62, 'H': 0.27}[metrics['PR']]
+        # scope changes PR weights
+        if metrics.get('S') == 'C':
+            pr = {'N': 0.85, 'L': 0.68, 'H': 0.5}[metrics['PR']]
+        imp = {'H': 0.56, 'L': 0.22, 'N': 0.0}
+        isc = 1 - (1 - imp[metrics['C']]) * (1 - imp[metrics['I']]) * (1 - imp[metrics['A']])
+        if metrics.get('S') == 'U':
+            impact = 6.42 * isc
+        else:
+            impact = 7.52 * (isc - 0.029) - 3.25 * (isc - 0.02) ** 15
+        exploit = 8.22 * av * ac * pr * ui
+        if impact <= 0:
+            return 0.0
+        if metrics.get('S') == 'U':
+            return min(impact + exploit, 10)
+        return min(1.08 * (impact + exploit), 10)
+    except Exception:
+        return None
+
 def vuln_rows(v):
     """Extract (osv_id, severity, cvss) from an OSV vuln object."""
     vid = v.get('id')
-    sev = None; cvss = None
+    sev = (v.get('database_specific') or {}).get('severity')
+    sev = GH_SEV.get(sev.upper()) if sev else None
+    cvss = None
     for s in v.get('severity') or []:
         if s.get('type') == 'CVSS_V3' and s.get('score'):
-            cvss = s['score']
-            sev = cvss_severity(cvss)
+            cvss = cvss3_base(s['score'])
             break
     if sev is None:
-        sev = (v.get('database_specific') or {}).get('severity')
-        sev = sev.upper() if sev else 'UNKNOWN'
+        if cvss is not None:
+            sev = cvss_severity(cvss)
+        else:
+            sev = 'UNKNOWN'
     aliases = v.get('aliases') or []
-    return {'osv_id': vid, 'severity': sev, 'cvss': cvss,
+    return {'osv_id': vid, 'severity': sev,
+            'cvss': cvss if cvss is not None else '',
             'aliases': ';'.join(aliases)}
 
 def main():
@@ -70,7 +106,8 @@ def main():
         if resp is None:
             print('chunk', i, 'failed; skipping')
             continue
-        for (n, v), purl, res in zip(chunk, [u for _, u in chunk], resp['results']):
+        for (nv, purl), res in zip(chunk, resp['results']):
+            n, v = nv
             vulns = [vuln_rows(x) for x in (res.get('vulns') or [])]
             results[f'{n}@{v}'] = {'purl': purl, 'vulns': vulns}
         print(i + len(chunk), '/', len(items), flush=True)
