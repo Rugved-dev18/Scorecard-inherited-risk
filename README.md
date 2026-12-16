@@ -127,8 +127,4 @@ export GITHUB_TOKEN=<your token>   # avoids rate limits
 bash run_all.sh
 ```
 
-## About how this was built
 
-The pipeline was written with AI-assisted coding (Devin), and I reviewed and
-checked the outputs. All numbers in this README come from the files in
-`results/`.
