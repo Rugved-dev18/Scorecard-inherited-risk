@@ -92,8 +92,12 @@ invisible to repo-level scorecards; it argues for dependency-level scoring
   are **version-level** at the pinned release tag. A dep's Scorecard score is
   also current, not as-of the project's release date.
 - OSV matches mean **exposure, not exploitability** — no reachability analysis.
-- **Coverage** is reported per project; if mean coverage < 70% this is stated
-  clearly. Deps whose npm `repository` field is missing/non-GitHub, or whose
+- **Coverage** averaged 77.9% of deps scored per project (min 59.9%); 8 of 30
+  projects fell below 70% coverage (yeojz/otplib 60%, texaryn/ajsf 65%,
+  ffetch 68%, identity-common-ts 67%, slidev 64%, react-email-editor 69%,
+  expo 70%, vueuse 66% — see `results/projects.csv`). Results for those
+  projects are based on a smaller scored subset and should be read with that
+  in mind. Deps whose npm `repository` field is missing/non-GitHub, or whose
   repo has no published Scorecard result, are unscored.
 - Lockfile parsing gives exact pins for `package-lock.json` (v2/v3/v1),
   `yarn.lock` (classic and Berry — Berry workspace/`link:`/`patch:` entries are
