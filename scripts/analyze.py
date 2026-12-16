@@ -44,10 +44,23 @@ def load_all():
         if not p.get('n_deps'):
             continue
         fn = f"sboms/{p['repo'].replace('/', '__')}.deps.json"
-        deps = json.load(open(fn))['deps']
+        deps_all = json.load(open(fn))['deps']
         sc = p['scorecard']
         checks = {c['name']: c.get('score') for c in sc.get('checks', [])}
         agg = sc.get('score')
+
+        # exclude self / same-monorepo packages: dep name is one of the npm
+        # package names that pointed at this repo, or dep's mapped repo IS
+        # this repo (workspace siblings)
+        own_pkgs = set(p.get('pkgs') or [])
+        def _internal(d):
+            if d['name'] in own_pkgs:
+                return True
+            m = mapping.get(d['name'])
+            return bool(m and m.get('repo') and
+                        m['repo'].lower() == p['repo'].lower())
+        deps = [d for d in deps_all if not _internal(d)]
+        n_internal = len(deps_all) - len(deps)
 
         def metrics_for(subset):
             hc_dir = hc_trans = 0
@@ -81,8 +94,14 @@ def load_all():
 
         runtime = [d for d in deps if not d.get('dev')]
         dev = [d for d in deps if d.get('dev')]
-        allm = metrics_for(deps)
-        rtm = metrics_for(runtime)
+        allm = metrics_for(deps) if deps else {
+            'n_hc': 0, 'n_hc_dir': 0, 'n_hc_trans': 0, 'n_scored': 0,
+            'min_sc': np.nan, 'median_sc': np.nan,
+            'pct_below4': np.nan, 'pct_below5': np.nan}
+        rtm = metrics_for(runtime) if runtime else {
+            'n_hc': np.nan, 'n_hc_dir': np.nan, 'n_hc_trans': np.nan,
+            'n_scored': 0, 'min_sc': np.nan, 'median_sc': np.nan,
+            'pct_below4': np.nan, 'pct_below5': np.nan}
         # dev-only vuln count (for sanity)
         dev_hc = sum(1 for d in dev
                      if any(v['severity'] in HC for v in
@@ -139,7 +158,9 @@ def load_all():
             'band': band(agg),
             'scorecard_agg': agg, 'scorecard_date': sc.get('date'),
             **{f'check_{k}': v for k, v in checks.items()},
-            'n_deps': n_all, 'n_deps_runtime': n_rt, 'n_deps_dev': len(dev),
+            'n_deps': n_all, 'n_deps_total_lockfile': len(deps_all),
+            'n_internal_deps': n_internal,
+            'n_deps_runtime': n_rt, 'n_deps_dev': len(dev),
             # all deps
             'n_vuln_deps_high_crit': allm['n_hc'],
             'n_vuln_deps_high_crit_direct': allm['n_hc_dir'],
@@ -235,6 +256,20 @@ def load_all():
         })
     band_df = pd.DataFrame(band_rows)
 
+    # ---------- Kruskal-Wallis across bands ----------
+    from scipy.stats import kruskal
+    kw_rows = []
+    for m in ['pct_deps_below_4', 'pct_deps_below_5',
+              'rt_pct_deps_below_4', 'rt_pct_deps_below_5']:
+        groups = [g[m].dropna().values for _, g in proj.groupby('band')]
+        groups = [g for g in groups if len(g) >= 3]
+        if len(groups) == 3:
+            H, p = kruskal(*groups)
+        else:
+            H, p = np.nan, np.nan
+        kw_rows.append({'metric': m, 'kruskal_H': H, 'p_value': p})
+    kw_df = pd.DataFrame(kw_rows)
+
     # ---------- headline ----------
     def headline_for(df):
         hi = df[df['scorecard_agg'] >= 8]
@@ -283,6 +318,7 @@ def load_all():
     stats.to_csv('results/correlations.csv', index=False)
     ols_df.to_csv('results/ols_regression.csv', index=False)
     band_df.to_csv('results/band_comparison.csv', index=False)
+    kw_df.to_csv('results/kruskal.csv', index=False)
     pd.DataFrame(stats_hicov).to_csv('results/correlations_highcov.csv', index=False)
     json.dump({'headline': headline, 'headline_excl_lowcov': headline_hicov,
                'low_coverage_projects': lowcov,
@@ -332,6 +368,9 @@ def load_all():
     print('lowcov projects:', lowcov)
     print('\nOLS:'); print(ols_df.to_string(index=False))
     print('\ncorrelations (highcov subset):'); print(pd.DataFrame(stats_hicov).to_string(index=False))
+    print('\nkruskal:'); print(kw_df.to_string(index=False))
+    print('\ninternal deps excluded per project:')
+    print(proj[['project', 'n_deps_total_lockfile', 'n_internal_deps', 'n_deps']].to_string(index=False))
     print('\ncoverage: mean %.1f%%, projects<70%%: %d/%d' % (
         proj['coverage'].mean() * 100, (proj['coverage'] < 0.7).sum(), len(proj)))
     print('unscored reasons:', unscored_reasons,

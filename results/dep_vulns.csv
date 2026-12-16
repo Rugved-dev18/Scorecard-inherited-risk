@@ -1494,11 +1494,6 @@ colinhacks/zod,vite@7.3.6,vite,True,True,GHSA-9jrq-w75r-8gcw,LOW,,CVE-2026-11294
 colinhacks/zod,vite@7.3.6,vite,True,True,GHSA-r825-w8mm-5pxw,MEDIUM,,CVE-2026-112944
 colinhacks/zod,vite@7.3.6,vite,True,True,GHSA-rq7h-c2jc-7f22,MEDIUM,,CVE-2026-112946
 colinhacks/zod,vitest@4.1.5,vitest,True,True,GHSA-82fw-gwwq-j7x9,MEDIUM,5.8163673,CVE-2026-84373
-colinhacks/zod,zod@3.24.3,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
-colinhacks/zod,zod@3.25.67,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
-colinhacks/zod,zod@3.25.68,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
-colinhacks/zod,zod@4.0.0-beta.20250420T053007,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
-colinhacks/zod,zod@4.0.8,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
 transloadit/uppy,body-parser@1.20.8,body-parser,False,False,GHSA-27r3-jxmh-p828,HIGH,7.4822427750000005,CVE-2026-111181
 transloadit/uppy,css-what@6.2.2,css-what,False,False,GHSA-2xp8-p559-r942,MEDIUM,5.299442775,CVE-2026-141400
 transloadit/uppy,css-what@6.2.2,css-what,False,False,GHSA-4x64-245j-54h4,MEDIUM,5.299442775,CVE-2026-141401
@@ -2174,9 +2169,6 @@ QwenLM/qwen-code,vite@7.3.6,vite,True,True,GHSA-rq7h-c2jc-7f22,MEDIUM,,CVE-2026-
 QwenLM/qwen-code,vitest@1.6.1,vitest,True,True,GHSA-5xrq-8626-4rwp,CRITICAL,9.760161495000002,CVE-2026-47429
 QwenLM/qwen-code,vitest@3.2.7,vitest,True,True,GHSA-82fw-gwwq-j7x9,MEDIUM,5.8163673,CVE-2026-84373
 QwenLM/qwen-code,zod@3.25.76,zod,False,True,GHSA-mrhx-c7xc-m3w5,HIGH,7.4822427750000005,CVE-2023-54404
-nextauthjs/next-auth,@auth/core@0.34.3,@auth/core,True,True,GHSA-7rqj-j65f-68wh,CRITICAL,,CVE-2026-73420
-nextauthjs/next-auth,@auth/core@0.34.3,@auth/core,True,True,GHSA-x445-f3h2-j279,MEDIUM,6.7972335600000005,CVE-2026-73419
-nextauthjs/next-auth,@auth/core@0.34.3,@auth/core,True,True,GHSA-xmf8-cvqr-rfgj,HIGH,7.4822427750000005,CVE-2026-73418
 nextauthjs/next-auth,@azure/identity@1.5.2,@azure/identity,False,False,GHSA-m5vv-6r4h-3vj9,MEDIUM,5.42977659,CVE-2024-35255;GO-2024-2918;PYSEC-2026-1209
 nextauthjs/next-auth,@babel/core@7.12.9,@babel/core,True,True,GHSA-4x5r-pxfx-6jf8,LOW,3.103429571884985,CVE-2026-49356
 nextauthjs/next-auth,@babel/core@7.25.2,@babel/core,True,True,GHSA-4x5r-pxfx-6jf8,LOW,3.103429571884985,CVE-2026-49356

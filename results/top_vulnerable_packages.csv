@@ -5,7 +5,7 @@ brace-expansion,14,ag-grid/ag-charts;ag-grid/ag-grid;colinhacks/zod;ealush/vest;
 tar,14,QwenLM/qwen-code;ag-grid/ag-charts;ag-grid/ag-grid;appium/appium;colinhacks/zod;czlonkowski/n8n-mcp;ealush/vest;expo/expo
 minimatch,13,ag-grid/ag-charts;ag-grid/ag-grid;colinhacks/zod;ealush/vest;facebook/docusaurus;gitbrent/PptxGenJS;h5bp/html5-boilerplate;nextauthjs/next-auth
 picomatch,13,ag-grid/ag-charts;ag-grid/ag-grid;colinhacks/zod;ealush/vest;facebook/docusaurus;gitbrent/PptxGenJS;h5bp/html5-boilerplate;nextauthjs/next-auth
-zod,13,QwenLM/qwen-code;ag-grid/ag-charts;ag-grid/ag-grid;colinhacks/zod;czlonkowski/n8n-mcp;ealush/vest;expo/expo;facebook/docusaurus
+zod,12,QwenLM/qwen-code;ag-grid/ag-charts;ag-grid/ag-grid;czlonkowski/n8n-mcp;ealush/vest;expo/expo;facebook/docusaurus;nextauthjs/next-auth
 postcss,12,ag-grid/ag-charts;colinhacks/zod;ealush/vest;facebook/docusaurus;gitbrent/PptxGenJS;h5bp/html5-boilerplate;nextauthjs/next-auth;pmndrs/react-spring
 js-yaml,12,colinhacks/zod;ealush/vest;facebook/docusaurus;gitbrent/PptxGenJS;h5bp/html5-boilerplate;nextauthjs/next-auth;pmndrs/react-spring;react-native-elements/react-native-elements
 ws,11,ag-grid/ag-charts;ag-grid/ag-grid;czlonkowski/n8n-mcp;ealush/vest;facebook/docusaurus;nextauthjs/next-auth;pmndrs/react-spring;react-native-elements/react-native-elements

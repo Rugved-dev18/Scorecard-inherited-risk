@@ -67,18 +67,23 @@ inherit risk from weak or vulnerable dependencies?
 
 ## Headline result
 
-**Yes — high Scorecard scores do not eliminate inherited dependency risk.**
+**High Scorecard scores are associated with a meaningfully smaller *share* of
+weak dependencies — but absolute inherited risk remains large.**
 
-- Among the 10 projects with Scorecard >= 8: **100%** have at least one
-  dependency scoring < 4 on Scorecard, and the *share* of weak deps is
-  meaningfully lower than in weak projects (median 40.9% of scored deps < 4
-  vs 46.8% in the <5 band; 53.1% vs 59.0% below 5) — but far from zero.
-- **40% (4/10)** of high-score projects ship at least one dependency with a
-  HIGH or CRITICAL OSV advisory at the pinned version — same 40% when
-  restricted to runtime deps only. Standouts: ag-grid/ag-charts (84
-  vulnerable dep rows), ag-grid/ag-grid (62), facebook/docusaurus (62).
-- Across all 30 projects, 80% have >= 1 HIGH/CRITICAL vulnerable dep,
-  almost all transitive.
+- Share of scored deps with Scorecard < 4, by band (medians): **>=8: 40.9%**,
+  5–8: 43.9%, <5: 46.8%. Kruskal-Wallis across the three bands:
+  p = 0.067 (all deps), **p = 0.0024 (runtime deps only)** for below-4;
+  p = 0.054 / **p = 0.012** for below-5. Spearman on runtime deps:
+  ρ = -0.68 (below-4 share), +0.71 (median dep score), both p < 0.001.
+- **But** "any weak dep" is trivially true at these tree sizes: 100% of
+  >=8 projects have >= 1 dep scoring < 4 — do not read that as a finding.
+- **40% (4/10)** of high-score projects ship >= 1 dependency with a HIGH or
+  CRITICAL OSV advisory at the pinned version (same for runtime-only).
+  However the OLS below shows raw vuln-dep *counts* are driven by tree size,
+  not project score.
+- Self/same-monorepo packages were excluded from all metrics (only ~28 dep
+  rows across 30 projects were affected — e.g. ag-grid's own workspace
+  packages; results are unchanged to 3 significant figures).
 
 ### Vuln-count sanity check (item 3)
 
@@ -108,15 +113,22 @@ deps detected):
 
 | metric | rho | p | partial rho (\| log n_deps) | p |
 |---|---|---|---|---|
-| n vuln deps HIGH/CRIT (all) | -0.541 | 0.002 | -0.594 | 0.0005 |
-| n vuln deps HIGH/CRIT (runtime) | -0.445 | 0.014 | -0.410 | 0.024 |
-| % deps Scorecard < 4 (all) | -0.424 | 0.019 | -0.412 | 0.024 |
+| n vuln deps HIGH/CRIT (all) | -0.541 | 0.002 | -0.596 | 0.0005 |
+| n vuln deps HIGH/CRIT (runtime) | -0.415 | 0.028 | -0.449 | 0.016 |
+| % deps Scorecard < 4 (all) | -0.418 | 0.022 | -0.404 | 0.027 |
 | % deps Scorecard < 4 (runtime) | **-0.685** | <0.001 | **-0.630** | 0.0004 |
-| % deps Scorecard < 5 (all) | -0.428 | 0.018 | -0.395 | 0.031 |
+| % deps Scorecard < 5 (all) | -0.420 | 0.021 | -0.387 | 0.035 |
 | % deps Scorecard < 5 (runtime) | -0.578 | 0.002 | — | — |
-| median dep Scorecard (all) | +0.438 | 0.016 | — | — |
-| median dep Scorecard (runtime) | **+0.717** | <0.001 | — | — |
+| median dep Scorecard (all) | +0.437 | 0.016 | — | — |
+| median dep Scorecard (runtime) | **+0.715** | <0.001 | — | — |
 | n deps (control) | -0.233 | 0.216 | — | — |
+
+Kruskal-Wallis across score bands (`results/kruskal.csv`):
+% deps <4 — all deps H = 5.42, **p = 0.067**; runtime deps H = 12.07,
+**p = 0.0024**. % deps <5 — all deps p = 0.054; runtime deps p = 0.012.
+Runtime-only stats exclude the 2 projects with 0 detected runtime deps
+(ffetch, html5-boilerplate) plus 1 with no scored runtime deps
+(react-email-editor), n = 27–28.
 
 ### OLS regression
 
@@ -124,15 +136,18 @@ deps detected):
 
 | model | term | coef | 95% CI |
 |---|---|---|---|
-| runtime vuln deps | project_score | -2.37 | [-6.06, 1.33] |
-| runtime vuln deps | log_n_deps | +15.07 | [7.76, 22.38] |
-| all vuln deps | project_score | -3.10 | [-6.97, 0.78] |
-| all vuln deps | log_n_deps | +15.42 | [7.76, 23.07] |
+| runtime vuln deps | project_score | -2.35 | [-6.25, 1.56] |
+| runtime vuln deps | log_n_deps | +14.78 | [7.07, 22.49] |
+| all vuln deps | project_score | -3.07 | [-6.93, 0.79] |
+| all vuln deps | log_n_deps | +15.34 | [7.70, 22.98] |
 
-R² ≈ 0.43. **The project_score coefficient is not significant once dependency
-count is controlled** — dep tree size, not project hygiene, drives the raw
-vuln-dep counts. The *share* of weak deps (pct_below_4/5), however, does
-correlate with score even after this control.
+R² ≈ 0.41–0.43. **The project_score coefficient is not significant once
+dependency count is controlled** (runtime model: -2.35, 95% CI
+[-6.25, 1.56]) — dep tree size, not project hygiene, drives raw vuln-dep
+counts. Claims that "better projects have fewer vulnerable deps" are NOT
+supported at the count level; what survives the control is the *share* of
+weak deps (pct_deps_below_4/5 correlations remain significant after
+residualizing on log n_deps).
 
 ### Band comparison (medians)
 
@@ -168,15 +183,16 @@ largest dep trees (ag-grid ×2) remain but mid-band coverage improves.
 
 ## Conclusion
 
-Good project hygiene does not insulate a repo from its dependency tree.
-Scorecard scores correlate *negatively* with inherited risk — strongly for
-the *share* of weak/vulnerable deps (runtime ρ up to -0.68), weakly-to-
-insignificantly for raw counts once tree size is controlled. Yet **every**
-project scoring >= 8 still depends on packages scoring < 4, and 40% ship
-HIGH/CRITICAL advisories, almost entirely via transitive deps invisible to
-repo-level checks. The risk is real and common; it argues for
-dependency-level scoring (OSV + per-repo Scorecard, as done here) as a
-complement to project scorecards.
+Project Scorecard scores carry *some* signal about dependency quality — the
+share of weakly-maintained deps is ~6–8pp lower in >=8 projects and the
+difference is statistically significant on runtime deps (Kruskal-Wallis
+p = 0.002) — but the absolute level of inherited risk stays high: roughly
+2 in 5 well-scored projects still ship HIGH/CRITICAL-vulnerable deps, and
+even the best projects have ~40% of their scored deps below Scorecard 4.
+Raw vulnerable-dep counts are explained by tree size, not hygiene (OLS:
+score n.s., log n_deps dominant). Repo-level scorecards alone are therefore
+insufficient; dependency-level signals (OSV + dep Scorecard) add real
+information.
 
 ## Limitations
 
@@ -191,7 +207,12 @@ complement to project scorecards.
 - Runtime/dev split: `package-lock.json` dev flags are authoritative;
   yarn/pnpm classification is name-based and misses transitive dev deps.
   Library repos whose published runtime deps aren't in the repo lockfile
-  (ffetch, html5-boilerplate) report ~0 runtime deps.
+  (ffetch, html5-boilerplate — 0 runtime deps detected) are **excluded from
+  all runtime-only statistics** (n = 28 for rt_ metrics). More generally, a
+  **repo lockfile reflects what the repo builds/tests with, not necessarily
+  what the published package depends on** — for libraries, prod deps may be
+  declared only in publish-time manifests or bundled, so "runtime" here means
+  "non-devDependencies in the repo", an approximation.
 - Lockfile parsing covers `package-lock.json` (v1/v2/v3), `yarn.lock`
   (classic + Berry; workspace/`link:`/`patch:` entries skipped), and
   `pnpm-lock.yaml` (v5/v6+). Monorepos contribute all workspace deps.

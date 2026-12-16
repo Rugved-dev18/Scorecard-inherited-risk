@@ -19,7 +19,7 @@
   "pct_inherited_risk": 100.0,
   "pct_inherited_risk_runtime": 100.0,
   "median_pct_below_4_hi": 0.4175259366467463,
-  "median_pct_below_5_hi": 0.5235970677033104
+  "median_pct_below_5_hi": 0.5240870240870241
  },
  "low_coverage_projects": [
   "yeojz/otplib",

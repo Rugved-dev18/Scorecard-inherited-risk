@@ -4206,11 +4206,6 @@ ag-grid/ag-charts,acorn@8.15.0,acornjs/acorn,4.8
 ag-grid/ag-charts,acorn@8.11.2,acornjs/acorn,4.8
 ag-grid/ag-charts,address@2.0.3,node-modules/address,3.3
 ag-grid/ag-charts,adjust-sourcemap-loader@4.0.0,bholloway/adjust-sourcemap-loader,2.3
-ag-grid/ag-charts,ag-charts-community@14.2.0,ag-grid/ag-charts,8.0
-ag-grid/ag-charts,ag-charts-core@14.2.0,ag-grid/ag-charts,8.0
-ag-grid/ag-charts,ag-charts-enterprise@14.2.0,ag-grid/ag-charts,8.0
-ag-grid/ag-charts,ag-charts-locale@14.2.0,ag-grid/ag-charts,8.0
-ag-grid/ag-charts,ag-charts-types@14.2.0,ag-grid/ag-charts,8.0
 ag-grid/ag-charts,ag-grid-angular@36.2.0,ag-grid/ag-grid,8.0
 ag-grid/ag-charts,ag-grid-community@36.2.0,ag-grid/ag-grid,8.0
 ag-grid/ag-charts,ag-grid-enterprise@36.2.0,ag-grid/ag-grid,8.0
@@ -7354,7 +7349,6 @@ facebook/docusaurus,@discoveryjs/json-ext@0.5.7,discoveryjs/json-ext,3.6
 facebook/docusaurus,@docsearch/core@4.6.2,algolia/docsearch,5.7
 facebook/docusaurus,@docsearch/css@4.6.2,algolia/docsearch,5.7
 facebook/docusaurus,@docsearch/react@4.6.2,algolia/docsearch,5.7
-facebook/docusaurus,@docusaurus/faster@3.9.2,facebook/docusaurus,7.5
 facebook/docusaurus,@docusaurus/responsive-loader@1.7.0,slorber/responsive-loader,2.1
 facebook/docusaurus,@emnapi/core@1.8.1,toyobayashi/emnapi,3.6
 facebook/docusaurus,@emnapi/runtime@1.8.1,toyobayashi/emnapi,3.6
@@ -9876,12 +9870,10 @@ expo/expo,@expo/ngrok-bin-win32-ia32@2.3.41,expo/ngrok,1.8
 expo/expo,@expo/ngrok-bin-win32-x64@2.3.41,expo/ngrok,1.8
 expo/expo,@expo/ngrok-bin@2.3.42,expo/ngrok,1.8
 expo/expo,@expo/ngrok@4.1.3,expo/ngrok,1.8
-expo/expo,@expo/plist@0.0.18,expo/expo,5.6
 expo/expo,@expo/react-native-action-sheet@4.1.1,expo/react-native-action-sheet,3.7
 expo/expo,@expo/rudder-sdk-node@1.1.1,expo/rudder-sdk-node,3.9
 expo/expo,@expo/spawn-async@1.8.0,expo/spawn-async,3.4
 expo/expo,@expo/vector-icons@15.1.1,expo/vector-icons,4.2
-expo/expo,@expo/xcpretty@4.4.6,expo/expo,5.6
 expo/expo,@humanwhocodes/config-array@0.13.0,humanwhocodes/config-array,3.7
 expo/expo,@humanwhocodes/object-schema@2.0.3,humanwhocodes/object-schema,3.2
 expo/expo,@img/sharp-darwin-arm64@0.34.2,lovell/sharp,6.7
@@ -10423,7 +10415,6 @@ expo/expo,expect-type@1.3.0,mmkal/expect-type,4.4
 expo/expo,expo-2d-context@0.0.3,expo/expo-2d-context,3.4
 expo/expo,expo-2d-context@0.0.4,expo/expo-2d-context,3.4
 expo/expo,expo-asset-utils@3.0.0,expo/expo-asset-utils,2.9
-expo/expo,expo-server@57.0.3,expo/expo,5.6
 expo/expo,expo-three@7.0.1,expo/expo-three,3.4
 expo/expo,express@5.2.1,expressjs/express,8.9
 expo/expo,fast-deep-equal@3.1.3,epoberezkin/fast-deep-equal,2.3
@@ -11402,10 +11393,8 @@ slidevjs/slidev,@shikijs/twoslash@4.6.1,shikijs/shiki,5.2
 slidevjs/slidev,@shikijs/types@4.6.0,shikijs/shiki,5.2
 slidevjs/slidev,@shikijs/types@4.6.1,shikijs/shiki,5.2
 slidevjs/slidev,@shikijs/vitepress-twoslash@4.6.1,shikijs/shiki,5.2
-slidevjs/slidev,@slidev/parser@0.47.5,slidevjs/slidev,5.7
 slidevjs/slidev,@slidev/theme-default@0.25.0,slidevjs/themes,2.9
 slidevjs/slidev,@slidev/theme-seriph@0.25.0,slidevjs/themes,2.9
-slidevjs/slidev,@slidev/types@0.47.5,slidevjs/slidev,5.7
 slidevjs/slidev,@surma/rollup-plugin-off-main-thread@2.2.3,surma/rollup-plugin-off-main-thread,2.4
 slidevjs/slidev,@types/chai@5.2.3,DefinitelyTyped/DefinitelyTyped,6.6
 slidevjs/slidev,@types/cli-progress@3.11.6,DefinitelyTyped/DefinitelyTyped,6.6
@@ -12530,7 +12519,6 @@ colinhacks/zod,@vue/shared@3.5.25,vuejs/core,6.2
 colinhacks/zod,@web-std/blob@3.0.5,web-std/io,3.7
 colinhacks/zod,@web-std/file@3.0.3,web-std/io,3.7
 colinhacks/zod,@web-std/stream@1.0.0,web-std/io,3.7
-colinhacks/zod,@zod/core@0.8.1,colinhacks/zod,5.5
 colinhacks/zod,@zxing/text-encoding@0.9.0,zxing-js/text-encoding,2.7
 colinhacks/zod,abort-controller@3.0.0,mysticatea/abort-controller,2.1
 colinhacks/zod,acorn-jsx@5.3.2,acornjs/acorn-jsx,2.6
@@ -13169,11 +13157,6 @@ colinhacks/zod,yargs-parser@20.2.9,yargs/yargs-parser,5.6
 colinhacks/zod,yargs@16.2.0,yargs/yargs,7.2
 colinhacks/zod,yocto-queue@0.1.0,sindresorhus/yocto-queue,3.5
 colinhacks/zod,yup@1.7.1,jquense/yup,3.1
-colinhacks/zod,zod@3.24.3,colinhacks/zod,5.5
-colinhacks/zod,zod@3.25.67,colinhacks/zod,5.5
-colinhacks/zod,zod@3.25.68,colinhacks/zod,5.5
-colinhacks/zod,zod@4.0.0-beta.20250420T053007,colinhacks/zod,5.5
-colinhacks/zod,zod@4.0.8,colinhacks/zod,5.5
 colinhacks/zod,zwitch@2.0.4,wooorm/zwitch,2.9
 transloadit/uppy,@algolia/abtesting@1.26.0,algolia/algoliasearch-client-javascript,5.0
 transloadit/uppy,@algolia/autocomplete-core@1.19.2,algolia/autocomplete,6.8
@@ -17546,10 +17529,6 @@ vueuse/vueuse,@vue/server-renderer@3.5.44,vuejs/core,6.2
 vueuse/vueuse,@vue/shared@3.5.42,vuejs/core,6.2
 vueuse/vueuse,@vue/shared@3.5.44,vuejs/core,6.2
 vueuse/vueuse,@vue/test-utils@2.5.1,vuejs/test-utils,6.5
-vueuse/vueuse,@vueuse/core@15.0.0,vueuse/vueuse,7.0
-vueuse/vueuse,@vueuse/integrations@15.0.0,vueuse/vueuse,7.0
-vueuse/vueuse,@vueuse/metadata@15.0.0,vueuse/vueuse,7.0
-vueuse/vueuse,@vueuse/shared@15.0.0,vueuse/vueuse,7.0
 vueuse/vueuse,@yuku-toolchain/darwin-arm64@0.25.0,yuku-toolchain/yuku,7.9
 vueuse/vueuse,@yuku-toolchain/darwin-x64@0.25.0,yuku-toolchain/yuku,7.9
 vueuse/vueuse,@yuku-toolchain/linux-arm64@0.25.0,yuku-toolchain/yuku,7.9
@@ -21118,7 +21097,6 @@ nextauthjs/next-auth,@algolia/requester-node-http@4.24.0,algolia/algoliasearch-c
 nextauthjs/next-auth,@algolia/transporter@4.24.0,algolia/algoliasearch-client-javascript,5.0
 nextauthjs/next-auth,@ampproject/remapping@2.3.0,ampproject/remapping,3.1
 nextauthjs/next-auth,@apidevtools/json-schema-ref-parser@9.1.2,APIDevTools/json-schema-ref-parser,5.1
-nextauthjs/next-auth,@auth/core@0.34.3,nextauthjs/next-auth,4.8
 nextauthjs/next-auth,@aws-crypto/sha256-browser@5.2.0,aws/aws-sdk-js-crypto-helpers,6.9
 nextauthjs/next-auth,@aws-crypto/sha256-js@5.2.0,aws/aws-sdk-js-crypto-helpers,6.9
 nextauthjs/next-auth,@aws-crypto/supports-web-crypto@5.2.0,aws/aws-sdk-js-crypto-helpers,6.9
@@ -23530,7 +23508,6 @@ react-native-elements/react-native-elements,@react-navigation/elements@2.8.1,rea
 react-native-elements/react-native-elements,@react-navigation/native-stack@7.6.2,react-navigation/react-navigation,5.5
 react-native-elements/react-native-elements,@react-navigation/native@7.1.19,react-navigation/react-navigation,5.5
 react-native-elements/react-native-elements,@react-navigation/routers@7.5.1,react-navigation/react-navigation,5.5
-react-native-elements/react-native-elements,@rneui/layout@0.0.0-alpha.6,react-native-elements/react-native-elements,3.5
 react-native-elements/react-native-elements,@sinonjs/commons@3.0.1,sinonjs/commons,3.4
 react-native-elements/react-native-elements,@sinonjs/fake-timers@10.3.0,sinonjs/fake-timers,6.2
 react-native-elements/react-native-elements,@testing-library/react-native@13.3.3,callstack/react-native-testing-library,5.7
@@ -29590,7 +29567,6 @@ ealush/vest,console-control-strings@1.1.0,iarna/console-control-strings,2.0
 ealush/vest,content-disposition@0.5.2,jshttp/content-disposition,6.4
 ealush/vest,content-disposition@0.5.4,jshttp/content-disposition,6.4
 ealush/vest,content-type@1.0.5,jshttp/content-type,7.4
-ealush/vest,context@3.0.2,ealush/vest,4.1
 ealush/vest,convert-source-map@2.0.0,thlorenz/convert-source-map,3.9
 ealush/vest,cookie-signature@1.0.7,visionmedia/node-cookie-signature,2.3
 ealush/vest,cookie@0.7.2,jshttp/cookie,7.9
@@ -30414,7 +30390,6 @@ ealush/vest,utils-merge@1.0.1,jaredhanson/utils-merge,2.1
 ealush/vest,uuid@8.3.2,uuidjs/uuid,4.2
 ealush/vest,value-equal@1.0.1,mjackson/value-equal,2.0
 ealush/vest,vary@1.1.2,jshttp/vary,6.0
-ealush/vest,vest-utils@0.0.3,ealush/vest,4.1
 ealush/vest,vfile-location@5.0.2,vfile/vfile-location,4.5
 ealush/vest,vfile-message@4.0.2,vfile/vfile-message,4.5
 ealush/vest,vfile@6.0.1,vfile/vfile,3.4
