@@ -1,0 +1,157 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "components": [
+  {
+   "type": "library",
+   "name": "@babel/parser",
+   "version": "7.17.7",
+   "purl": "pkg:npm/@babel%2Fparser@7.17.7"
+  },
+  {
+   "type": "library",
+   "name": "@vue/compiler-core",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fcompiler-core@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/compiler-dom",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fcompiler-dom@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/compiler-sfc",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fcompiler-sfc@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/compiler-ssr",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fcompiler-ssr@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/reactivity-transform",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Freactivity-transform@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/reactivity",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Freactivity@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/runtime-core",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fruntime-core@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/runtime-dom",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fruntime-dom@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/server-renderer",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fserver-renderer@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "@vue/shared",
+   "version": "3.2.31",
+   "purl": "pkg:npm/@vue%2Fshared@3.2.31"
+  },
+  {
+   "type": "library",
+   "name": "csstype",
+   "version": "2.6.20",
+   "purl": "pkg:npm/csstype@2.6.20"
+  },
+  {
+   "type": "library",
+   "name": "dom7",
+   "version": "4.0.4",
+   "purl": "pkg:npm/dom7@4.0.4"
+  },
+  {
+   "type": "library",
+   "name": "estree-walker",
+   "version": "2.0.2",
+   "purl": "pkg:npm/estree-walker@2.0.2"
+  },
+  {
+   "type": "library",
+   "name": "magic-string",
+   "version": "0.25.9",
+   "purl": "pkg:npm/magic-string@0.25.9"
+  },
+  {
+   "type": "library",
+   "name": "nanoid",
+   "version": "3.3.1",
+   "purl": "pkg:npm/nanoid@3.3.1"
+  },
+  {
+   "type": "library",
+   "name": "picocolors",
+   "version": "1.0.0",
+   "purl": "pkg:npm/picocolors@1.0.0"
+  },
+  {
+   "type": "library",
+   "name": "postcss",
+   "version": "8.4.11",
+   "purl": "pkg:npm/postcss@8.4.11"
+  },
+  {
+   "type": "library",
+   "name": "source-map-js",
+   "version": "1.0.2",
+   "purl": "pkg:npm/source-map-js@1.0.2"
+  },
+  {
+   "type": "library",
+   "name": "source-map",
+   "version": "0.6.1",
+   "purl": "pkg:npm/source-map@0.6.1"
+  },
+  {
+   "type": "library",
+   "name": "sourcemap-codec",
+   "version": "1.4.8",
+   "purl": "pkg:npm/sourcemap-codec@1.4.8"
+  },
+  {
+   "type": "library",
+   "name": "ssr-window",
+   "version": "4.0.2",
+   "purl": "pkg:npm/ssr-window@4.0.2"
+  },
+  {
+   "type": "library",
+   "name": "swiper",
+   "version": "8.0.7",
+   "purl": "pkg:npm/swiper@8.0.7"
+  },
+  {
+   "type": "library",
+   "name": "typescript",
+   "version": "4.6.2",
+   "purl": "pkg:npm/typescript@4.6.2"
+  },
+  {
+   "type": "library",
+   "name": "vue",
+   "version": "3.2.31",
+   "purl": "pkg:npm/vue@3.2.31"
+  }
+ ]
+}

@@ -16,20 +16,27 @@ def main():
         dest = f'repos/{safe}'
         ok = True
         if not os.path.exists(os.path.join(dest, '.git')):
-            # fetch raw lockfile listing not needed; shallow clone at tag
             p = subprocess.run(
-                ['git', 'clone', '--depth', '1', '--branch', tag,
-                 f'https://github.com/{repo}.git', dest],
-                capture_output=True, text=True, timeout=600)
+                ['git', '-c', 'core.longpaths=true', 'clone', '--depth', '1',
+                 '--branch', tag, f'https://github.com/{repo}.git', dest],
+                capture_output=True, text=True, timeout=900)
             if p.returncode != 0:
                 print('clone failed', repo, tag, p.stderr[-200:])
                 ok = False
+        elif not os.path.exists(os.path.join(dest, r['lockfile'])):
+            # previous clone may have failed checkout (long paths) - repair
+            subprocess.run(['git', '-C', dest, '-c', 'core.longpaths=true',
+                            'checkout', '-f', 'HEAD'],
+                           capture_output=True, text=True, timeout=600)
         sha = None
         if ok:
             sha = subprocess.run(['git', '-C', dest, 'rev-parse', 'HEAD'],
                                  capture_output=True, text=True).stdout.strip()
-        deps, err = (None, 'clone failed') if not ok else \
-            process_repo(dest, 'sboms', r['lockfile'], repo)
+        try:
+            deps, err = (None, 'clone failed') if not ok else \
+                process_repo(dest, 'sboms', r['lockfile'], repo)
+        except Exception as e:
+            deps, err = None, f'parse error: {e}'
         results.append({'repo': repo, 'tag': tag, 'sha': sha,
                         'lockfile': r['lockfile'], 'scorecard': r['scorecard'],
                         'pkgs': r.get('pkgs'), 'run_date': run_date,
