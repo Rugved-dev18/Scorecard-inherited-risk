@@ -61,7 +61,8 @@
    "type": "library",
    "name": "@ai-sdk/react",
    "version": "2.0.133",
-   "purl": "pkg:npm/@ai-sdk%2Freact@2.0.133"
+   "purl": "pkg:npm/@ai-sdk%2Freact@2.0.133",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1003,7 +1004,8 @@
    "type": "library",
    "name": "@crowdin/cli",
    "version": "3.19.4",
-   "purl": "pkg:npm/@crowdin%2Fcli@3.19.4"
+   "purl": "pkg:npm/@crowdin%2Fcli@3.19.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2551,7 +2553,8 @@
    "type": "library",
    "name": "@prettier/plugin-xml",
    "version": "2.2.0",
-   "purl": "pkg:npm/@prettier%2Fplugin-xml@2.2.0"
+   "purl": "pkg:npm/@prettier%2Fplugin-xml@2.2.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2983,7 +2986,8 @@
    "type": "library",
    "name": "@swc/core",
    "version": "1.15.43",
-   "purl": "pkg:npm/@swc%2Fcore@1.15.43"
+   "purl": "pkg:npm/@swc%2Fcore@1.15.43",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3073,7 +3077,8 @@
    "type": "library",
    "name": "@swc/jest",
    "version": "0.2.39",
-   "purl": "pkg:npm/@swc%2Fjest@0.2.39"
+   "purl": "pkg:npm/@swc%2Fjest@0.2.39",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3091,19 +3096,22 @@
    "type": "library",
    "name": "@testing-library/dom",
    "version": "10.4.1",
-   "purl": "pkg:npm/@testing-library%2Fdom@10.4.1"
+   "purl": "pkg:npm/@testing-library%2Fdom@10.4.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@testing-library/jest-dom",
    "version": "6.9.1",
-   "purl": "pkg:npm/@testing-library%2Fjest-dom@6.9.1"
+   "purl": "pkg:npm/@testing-library%2Fjest-dom@6.9.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@testing-library/react",
    "version": "16.3.2",
-   "purl": "pkg:npm/@testing-library%2Freact@16.3.2"
+   "purl": "pkg:npm/@testing-library%2Freact@16.3.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3523,7 +3531,8 @@
    "type": "library",
    "name": "@types/fs-extra",
    "version": "11.0.4",
-   "purl": "pkg:npm/@types%2Ffs-extra@11.0.4"
+   "purl": "pkg:npm/@types%2Ffs-extra@11.0.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3601,13 +3610,15 @@
    "type": "library",
    "name": "@types/jest",
    "version": "29.5.14",
-   "purl": "pkg:npm/@types%2Fjest@29.5.14"
+   "purl": "pkg:npm/@types%2Fjest@29.5.14",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@types/jest",
    "version": "30.0.0",
-   "purl": "pkg:npm/@types%2Fjest@30.0.0"
+   "purl": "pkg:npm/@types%2Fjest@30.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3649,7 +3660,8 @@
    "type": "library",
    "name": "@types/lodash",
    "version": "4.17.12",
-   "purl": "pkg:npm/@types%2Flodash@4.17.12"
+   "purl": "pkg:npm/@types%2Flodash@4.17.12",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3709,19 +3721,22 @@
    "type": "library",
    "name": "@types/node",
    "version": "22.7.9",
-   "purl": "pkg:npm/@types%2Fnode@22.7.9"
+   "purl": "pkg:npm/@types%2Fnode@22.7.9",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@types/node",
    "version": "17.0.45",
-   "purl": "pkg:npm/@types%2Fnode@17.0.45"
+   "purl": "pkg:npm/@types%2Fnode@17.0.45",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@types/node",
    "version": "20.19.37",
-   "purl": "pkg:npm/@types%2Fnode@20.19.37"
+   "purl": "pkg:npm/@types%2Fnode@20.19.37",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3757,7 +3772,8 @@
    "type": "library",
    "name": "@types/prompts",
    "version": "2.4.9",
-   "purl": "pkg:npm/@types%2Fprompts@2.4.9"
+   "purl": "pkg:npm/@types%2Fprompts@2.4.9",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3799,7 +3815,8 @@
    "type": "library",
    "name": "@types/react",
    "version": "19.2.10",
-   "purl": "pkg:npm/@types%2Freact@19.2.10"
+   "purl": "pkg:npm/@types%2Freact@19.2.10",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3829,7 +3846,8 @@
    "type": "library",
    "name": "@types/semver",
    "version": "7.5.8",
-   "purl": "pkg:npm/@types%2Fsemver@7.5.8"
+   "purl": "pkg:npm/@types%2Fsemver@7.5.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3859,7 +3877,8 @@
    "type": "library",
    "name": "@types/shelljs",
    "version": "0.8.15",
-   "purl": "pkg:npm/@types%2Fshelljs@0.8.15"
+   "purl": "pkg:npm/@types%2Fshelljs@0.8.15",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3985,13 +4004,15 @@
    "type": "library",
    "name": "@typescript-eslint/eslint-plugin",
    "version": "5.62.0",
-   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.62.0"
+   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.62.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@typescript-eslint/parser",
    "version": "5.62.0",
-   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.62.0"
+   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.62.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -5779,7 +5800,8 @@
    "type": "library",
    "name": "cross-env",
    "version": "7.0.3",
-   "purl": "pkg:npm/cross-env@7.0.3"
+   "purl": "pkg:npm/cross-env@7.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -5857,7 +5879,8 @@
    "type": "library",
    "name": "cspell",
    "version": "8.18.1",
-   "purl": "pkg:npm/cspell@8.18.1"
+   "purl": "pkg:npm/cspell@8.18.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -6949,13 +6972,15 @@
    "type": "library",
    "name": "eslint-config-airbnb",
    "version": "19.0.4",
-   "purl": "pkg:npm/eslint-config-airbnb@19.0.4"
+   "purl": "pkg:npm/eslint-config-airbnb@19.0.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-config-prettier",
    "version": "8.10.0",
-   "purl": "pkg:npm/eslint-config-prettier@8.10.0"
+   "purl": "pkg:npm/eslint-config-prettier@8.10.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -6979,49 +7004,57 @@
    "type": "library",
    "name": "eslint-plugin-header",
    "version": "3.1.1",
-   "purl": "pkg:npm/eslint-plugin-header@3.1.1"
+   "purl": "pkg:npm/eslint-plugin-header@3.1.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-import",
    "version": "2.31.0",
-   "purl": "pkg:npm/eslint-plugin-import@2.31.0"
+   "purl": "pkg:npm/eslint-plugin-import@2.31.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-jest",
    "version": "27.9.0",
-   "purl": "pkg:npm/eslint-plugin-jest@27.9.0"
+   "purl": "pkg:npm/eslint-plugin-jest@27.9.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-jsx-a11y",
    "version": "6.10.1",
-   "purl": "pkg:npm/eslint-plugin-jsx-a11y@6.10.1"
+   "purl": "pkg:npm/eslint-plugin-jsx-a11y@6.10.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-react-compiler",
    "version": "19.0.0-beta-40c6c23-20250301",
-   "purl": "pkg:npm/eslint-plugin-react-compiler@19.0.0-beta-40c6c23-20250301"
+   "purl": "pkg:npm/eslint-plugin-react-compiler@19.0.0-beta-40c6c23-20250301",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-react-hooks",
    "version": "4.6.2",
-   "purl": "pkg:npm/eslint-plugin-react-hooks@4.6.2"
+   "purl": "pkg:npm/eslint-plugin-react-hooks@4.6.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-react",
    "version": "7.37.2",
-   "purl": "pkg:npm/eslint-plugin-react@7.37.2"
+   "purl": "pkg:npm/eslint-plugin-react@7.37.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-regexp",
    "version": "1.15.0",
-   "purl": "pkg:npm/eslint-plugin-regexp@1.15.0"
+   "purl": "pkg:npm/eslint-plugin-regexp@1.15.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -7057,7 +7090,8 @@
    "type": "library",
    "name": "eslint",
    "version": "8.57.1",
-   "purl": "pkg:npm/eslint@8.57.1"
+   "purl": "pkg:npm/eslint@8.57.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8293,7 +8327,8 @@
    "type": "library",
    "name": "husky",
    "version": "8.0.3",
-   "purl": "pkg:npm/husky@8.0.3"
+   "purl": "pkg:npm/husky@8.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8359,7 +8394,8 @@
    "type": "library",
    "name": "image-size",
    "version": "2.0.2",
-   "purl": "pkg:npm/image-size@2.0.2"
+   "purl": "pkg:npm/image-size@2.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9067,7 +9103,8 @@
    "type": "library",
    "name": "jest-environment-jsdom",
    "version": "30.2.0",
-   "purl": "pkg:npm/jest-environment-jsdom@30.2.0"
+   "purl": "pkg:npm/jest-environment-jsdom@30.2.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9163,13 +9200,15 @@
    "type": "library",
    "name": "jest-serializer-ansi-escapes",
    "version": "4.0.0",
-   "purl": "pkg:npm/jest-serializer-ansi-escapes@4.0.0"
+   "purl": "pkg:npm/jest-serializer-ansi-escapes@4.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "jest-serializer-react-helmet-async",
    "version": "1.0.21",
-   "purl": "pkg:npm/jest-serializer-react-helmet-async@1.0.21"
+   "purl": "pkg:npm/jest-serializer-react-helmet-async@1.0.21",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9223,7 +9262,8 @@
    "type": "library",
    "name": "jest",
    "version": "30.2.0",
-   "purl": "pkg:npm/jest@30.2.0"
+   "purl": "pkg:npm/jest@30.2.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9499,13 +9539,15 @@
    "type": "library",
    "name": "lerna-changelog",
    "version": "2.2.0",
-   "purl": "pkg:npm/lerna-changelog@2.2.0"
+   "purl": "pkg:npm/lerna-changelog@2.2.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "lerna",
    "version": "7.4.2",
-   "purl": "pkg:npm/lerna@7.4.2"
+   "purl": "pkg:npm/lerna@7.4.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9625,7 +9667,8 @@
    "type": "library",
    "name": "lint-staged",
    "version": "13.2.3",
-   "purl": "pkg:npm/lint-staged@13.2.3"
+   "purl": "pkg:npm/lint-staged@13.2.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9703,7 +9746,8 @@
    "type": "library",
    "name": "lockfile-lint",
    "version": "4.14.0",
-   "purl": "pkg:npm/lockfile-lint@4.14.0"
+   "purl": "pkg:npm/lockfile-lint@4.14.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -10897,7 +10941,8 @@
    "type": "library",
    "name": "npm-run-all",
    "version": "4.1.5",
-   "purl": "pkg:npm/npm-run-all@4.1.5"
+   "purl": "pkg:npm/npm-run-all@4.1.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11347,7 +11392,8 @@
    "type": "library",
    "name": "patch-package",
    "version": "8.0.0",
-   "purl": "pkg:npm/patch-package@8.0.0"
+   "purl": "pkg:npm/patch-package@8.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11539,7 +11585,8 @@
    "type": "library",
    "name": "pkg-pr-new",
    "version": "0.0.66",
-   "purl": "pkg:npm/pkg-pr-new@0.0.66"
+   "purl": "pkg:npm/pkg-pr-new@0.0.66",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12007,7 +12054,8 @@
    "type": "library",
    "name": "postinstall-postinstall",
    "version": "2.1.0",
-   "purl": "pkg:npm/postinstall-postinstall@2.1.0"
+   "purl": "pkg:npm/postinstall-postinstall@2.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12025,7 +12073,8 @@
    "type": "library",
    "name": "prettier",
    "version": "2.8.8",
-   "purl": "pkg:npm/prettier@2.8.8"
+   "purl": "pkg:npm/prettier@2.8.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12277,13 +12326,15 @@
    "type": "library",
    "name": "react-dom",
    "version": "16.14.0",
-   "purl": "pkg:npm/react-dom@16.14.0"
+   "purl": "pkg:npm/react-dom@16.14.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "react-dom",
    "version": "19.2.4",
-   "purl": "pkg:npm/react-dom@19.2.4"
+   "purl": "pkg:npm/react-dom@19.2.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12367,13 +12418,15 @@
    "type": "library",
    "name": "react",
    "version": "16.14.0",
-   "purl": "pkg:npm/react@16.14.0"
+   "purl": "pkg:npm/react@16.14.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "react",
    "version": "19.2.4",
-   "purl": "pkg:npm/react@19.2.4"
+   "purl": "pkg:npm/react@19.2.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12805,19 +12858,22 @@
    "type": "library",
    "name": "rimraf",
    "version": "2.7.1",
-   "purl": "pkg:npm/rimraf@2.7.1"
+   "purl": "pkg:npm/rimraf@2.7.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "rimraf",
    "version": "3.0.2",
-   "purl": "pkg:npm/rimraf@3.0.2"
+   "purl": "pkg:npm/rimraf@3.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "rimraf",
    "version": "4.4.1",
-   "purl": "pkg:npm/rimraf@4.4.1"
+   "purl": "pkg:npm/rimraf@4.4.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13105,7 +13161,8 @@
    "type": "library",
    "name": "sharp",
    "version": "0.32.6",
-   "purl": "pkg:npm/sharp@0.32.6"
+   "purl": "pkg:npm/sharp@0.32.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13573,13 +13630,15 @@
    "type": "library",
    "name": "strip-ansi",
    "version": "6.0.1",
-   "purl": "pkg:npm/strip-ansi@6.0.1"
+   "purl": "pkg:npm/strip-ansi@6.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "strip-ansi",
    "version": "7.1.0",
-   "purl": "pkg:npm/strip-ansi@7.1.0"
+   "purl": "pkg:npm/strip-ansi@7.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13669,7 +13728,8 @@
    "type": "library",
    "name": "stylelint-config-prettier",
    "version": "9.0.5",
-   "purl": "pkg:npm/stylelint-config-prettier@9.0.5"
+   "purl": "pkg:npm/stylelint-config-prettier@9.0.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13681,13 +13741,15 @@
    "type": "library",
    "name": "stylelint-config-standard",
    "version": "29.0.0",
-   "purl": "pkg:npm/stylelint-config-standard@29.0.0"
+   "purl": "pkg:npm/stylelint-config-standard@29.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "stylelint",
    "version": "14.16.1",
-   "purl": "pkg:npm/stylelint@14.16.1"
+   "purl": "pkg:npm/stylelint@14.16.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -14251,13 +14313,15 @@
    "type": "library",
    "name": "typescript",
    "version": "5.9.3",
-   "purl": "pkg:npm/typescript@5.9.3"
+   "purl": "pkg:npm/typescript@5.9.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typescript",
    "version": "6.0.2",
-   "purl": "pkg:npm/typescript@6.0.2"
+   "purl": "pkg:npm/typescript@6.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",

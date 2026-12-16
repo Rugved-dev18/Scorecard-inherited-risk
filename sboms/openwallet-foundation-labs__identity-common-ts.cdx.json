@@ -7,7 +7,8 @@
    "type": "library",
    "name": "@biomejs/biome",
    "version": "2.5.13",
-   "purl": "pkg:npm/@biomejs%2Fbiome@2.5.13"
+   "purl": "pkg:npm/@biomejs%2Fbiome@2.5.13",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -115,7 +116,8 @@
    "type": "library",
    "name": "@changesets/cli",
    "version": "3.0.3",
-   "purl": "pkg:npm/@changesets%2Fcli@3.0.3"
+   "purl": "pkg:npm/@changesets%2Fcli@3.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -391,7 +393,8 @@
    "type": "library",
    "name": "@fast-check/vitest",
    "version": "0.5.0",
-   "purl": "pkg:npm/@fast-check%2Fvitest@0.5.0"
+   "purl": "pkg:npm/@fast-check%2Fvitest@0.5.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -481,7 +484,8 @@
    "type": "library",
    "name": "@noble/curves",
    "version": "2.4.0",
-   "purl": "pkg:npm/@noble%2Fcurves@2.4.0"
+   "purl": "pkg:npm/@noble%2Fcurves@2.4.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -559,7 +563,8 @@
    "type": "library",
    "name": "@panva/hkdf",
    "version": "1.2.1",
-   "purl": "pkg:npm/@panva%2Fhkdf@1.2.1"
+   "purl": "pkg:npm/@panva%2Fhkdf@1.2.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -661,7 +666,8 @@
    "type": "library",
    "name": "@peculiar/x509",
    "version": "3.1.0",
-   "purl": "pkg:npm/@peculiar%2Fx509@3.1.0"
+   "purl": "pkg:npm/@peculiar%2Fx509@3.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1027,7 +1033,8 @@
    "type": "library",
    "name": "@types/node",
    "version": "26.6.6",
-   "purl": "pkg:npm/@types%2Fnode@26.6.6"
+   "purl": "pkg:npm/@types%2Fnode@26.6.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1225,13 +1232,15 @@
    "type": "library",
    "name": "ajv-formats",
    "version": "3.0.1",
-   "purl": "pkg:npm/ajv-formats@3.0.1"
+   "purl": "pkg:npm/ajv-formats@3.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "ajv",
    "version": "8.20.0",
-   "purl": "pkg:npm/ajv@8.20.0"
+   "purl": "pkg:npm/ajv@8.20.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1465,7 +1474,8 @@
    "type": "library",
    "name": "fast-check",
    "version": "4.10.3",
-   "purl": "pkg:npm/fast-check@4.10.3"
+   "purl": "pkg:npm/fast-check@4.10.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1579,7 +1589,8 @@
    "type": "library",
    "name": "hpke",
    "version": "1.1.8",
-   "purl": "pkg:npm/hpke@1.1.8"
+   "purl": "pkg:npm/hpke@1.1.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1591,7 +1602,8 @@
    "type": "library",
    "name": "husky",
    "version": "9.1.7",
-   "purl": "pkg:npm/husky@9.1.7"
+   "purl": "pkg:npm/husky@9.1.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1681,7 +1693,8 @@
    "type": "library",
    "name": "jose",
    "version": "6.2.18",
-   "purl": "pkg:npm/jose@6.2.18"
+   "purl": "pkg:npm/jose@6.2.18",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1801,7 +1814,8 @@
    "type": "library",
    "name": "lint-staged",
    "version": "17.6.1",
-   "purl": "pkg:npm/lint-staged@17.6.1"
+   "purl": "pkg:npm/lint-staged@17.6.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1825,7 +1839,8 @@
    "type": "library",
    "name": "markdownlint-cli2",
    "version": "0.24.2",
-   "purl": "pkg:npm/markdownlint-cli2@0.24.2"
+   "purl": "pkg:npm/markdownlint-cli2@0.24.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2017,7 +2032,8 @@
    "type": "library",
    "name": "msw",
    "version": "2.15.0",
-   "purl": "pkg:npm/msw@2.15.0"
+   "purl": "pkg:npm/msw@2.15.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2149,7 +2165,8 @@
    "type": "library",
    "name": "reflect-metadata",
    "version": "0.2.2",
-   "purl": "pkg:npm/reflect-metadata@0.2.2"
+   "purl": "pkg:npm/reflect-metadata@0.2.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2365,7 +2382,8 @@
    "type": "library",
    "name": "tsdown",
    "version": "0.23.7",
-   "purl": "pkg:npm/tsdown@0.23.7"
+   "purl": "pkg:npm/tsdown@0.23.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2383,7 +2401,8 @@
    "type": "library",
    "name": "tsx",
    "version": "4.23.15",
-   "purl": "pkg:npm/tsx@4.23.15"
+   "purl": "pkg:npm/tsx@4.23.15",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2401,7 +2420,8 @@
    "type": "library",
    "name": "typescript",
    "version": "7.0.2",
-   "purl": "pkg:npm/typescript@7.0.2"
+   "purl": "pkg:npm/typescript@7.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2449,13 +2469,15 @@
    "type": "library",
    "name": "vite",
    "version": "8.3.8",
-   "purl": "pkg:npm/vite@8.3.8"
+   "purl": "pkg:npm/vite@8.3.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitest",
    "version": "5.1.1",
-   "purl": "pkg:npm/vitest@5.1.1"
+   "purl": "pkg:npm/vitest@5.1.1",
+   "scope": "excluded"
   },
   {
    "type": "library",

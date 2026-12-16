@@ -433,7 +433,8 @@
    "type": "library",
    "name": "@eslint/js",
    "version": "10.0.1",
-   "purl": "pkg:npm/@eslint%2Fjs@10.0.1"
+   "purl": "pkg:npm/@eslint%2Fjs@10.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -535,7 +536,8 @@
    "type": "library",
    "name": "@modelcontextprotocol/client",
    "version": "2.5.0",
-   "purl": "pkg:npm/@modelcontextprotocol%2Fclient@2.5.0"
+   "purl": "pkg:npm/@modelcontextprotocol%2Fclient@2.5.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -877,7 +879,8 @@
    "type": "library",
    "name": "@types/express",
    "version": "5.0.6",
-   "purl": "pkg:npm/@types%2Fexpress@5.0.6"
+   "purl": "pkg:npm/@types%2Fexpress@5.0.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -925,7 +928,8 @@
    "type": "library",
    "name": "@types/node",
    "version": "24.19.5",
-   "purl": "pkg:npm/@types%2Fnode@24.19.5"
+   "purl": "pkg:npm/@types%2Fnode@24.19.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -967,7 +971,8 @@
    "type": "library",
    "name": "@types/ws",
    "version": "8.18.2",
-   "purl": "pkg:npm/@types%2Fws@8.18.2"
+   "purl": "pkg:npm/@types%2Fws@8.18.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1045,7 +1050,8 @@
    "type": "library",
    "name": "@vitest/coverage-v8",
    "version": "4.1.12",
-   "purl": "pkg:npm/@vitest%2Fcoverage-v8@4.1.12"
+   "purl": "pkg:npm/@vitest%2Fcoverage-v8@4.1.12",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1225,7 +1231,8 @@
    "type": "library",
    "name": "archiver",
    "version": "8.0.0",
-   "purl": "pkg:npm/archiver@8.0.0"
+   "purl": "pkg:npm/archiver@8.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1579,7 +1586,8 @@
    "type": "library",
    "name": "esbuild",
    "version": "0.28.2",
-   "purl": "pkg:npm/esbuild@0.28.2"
+   "purl": "pkg:npm/esbuild@0.28.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1597,7 +1605,8 @@
    "type": "library",
    "name": "eslint-plugin-security",
    "version": "4.2.1",
-   "purl": "pkg:npm/eslint-plugin-security@4.2.1"
+   "purl": "pkg:npm/eslint-plugin-security@4.2.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1621,7 +1630,8 @@
    "type": "library",
    "name": "eslint",
    "version": "10.16.0",
-   "purl": "pkg:npm/eslint@10.16.0"
+   "purl": "pkg:npm/eslint@10.16.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1723,7 +1733,8 @@
    "type": "library",
    "name": "fast-check",
    "version": "4.11.0",
-   "purl": "pkg:npm/fast-check@4.11.0"
+   "purl": "pkg:npm/fast-check@4.11.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1837,7 +1848,8 @@
    "type": "library",
    "name": "globals",
    "version": "17.14.0",
-   "purl": "pkg:npm/globals@17.14.0"
+   "purl": "pkg:npm/globals@17.14.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2371,7 +2383,8 @@
    "type": "library",
    "name": "prettier",
    "version": "3.10.1",
-   "purl": "pkg:npm/prettier@3.10.1"
+   "purl": "pkg:npm/prettier@3.10.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2791,7 +2804,8 @@
    "type": "library",
    "name": "tsx",
    "version": "4.23.15",
-   "purl": "pkg:npm/tsx@4.23.15"
+   "purl": "pkg:npm/tsx@4.23.15",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2809,13 +2823,15 @@
    "type": "library",
    "name": "typescript-eslint",
    "version": "8.74.0",
-   "purl": "pkg:npm/typescript-eslint@8.74.0"
+   "purl": "pkg:npm/typescript-eslint@8.74.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typescript",
    "version": "6.0.3",
-   "purl": "pkg:npm/typescript@6.0.3"
+   "purl": "pkg:npm/typescript@6.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2905,13 +2921,15 @@
    "type": "library",
    "name": "vitepress",
    "version": "1.6.4",
-   "purl": "pkg:npm/vitepress@1.6.4"
+   "purl": "pkg:npm/vitepress@1.6.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitest",
    "version": "4.1.12",
-   "purl": "pkg:npm/vitest@4.1.12"
+   "purl": "pkg:npm/vitest@4.1.12",
+   "scope": "excluded"
   },
   {
    "type": "library",

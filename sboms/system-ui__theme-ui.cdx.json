@@ -997,7 +997,8 @@
    "type": "library",
    "name": "@babel/register",
    "version": "7.25.7",
-   "purl": "pkg:npm/@babel%2Fregister@7.25.7"
+   "purl": "pkg:npm/@babel%2Fregister@7.25.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1993,7 +1994,8 @@
    "type": "library",
    "name": "@mdx-js/mdx",
    "version": "2.3.0",
-   "purl": "pkg:npm/@mdx-js%2Fmdx@2.3.0"
+   "purl": "pkg:npm/@mdx-js%2Fmdx@2.3.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3181,7 +3183,8 @@
    "type": "library",
    "name": "@types/lodash.merge",
    "version": "4.6.9",
-   "purl": "pkg:npm/@types%2Flodash.merge@4.6.9"
+   "purl": "pkg:npm/@types%2Flodash.merge@4.6.9",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3211,7 +3214,8 @@
    "type": "library",
    "name": "@types/mdx",
    "version": "2.0.13",
-   "purl": "pkg:npm/@types%2Fmdx@2.0.13"
+   "purl": "pkg:npm/@types%2Fmdx@2.0.13",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3283,7 +3287,8 @@
    "type": "library",
    "name": "@types/pluralize",
    "version": "0.0.29",
-   "purl": "pkg:npm/@types%2Fpluralize@0.0.29"
+   "purl": "pkg:npm/@types%2Fpluralize@0.0.29",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4393,7 +4398,8 @@
    "type": "library",
    "name": "babel-eslint",
    "version": "10.1.0",
-   "purl": "pkg:npm/babel-eslint@10.1.0"
+   "purl": "pkg:npm/babel-eslint@10.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4501,7 +4507,8 @@
    "type": "library",
    "name": "babel-polyfill",
    "version": "6.26.0",
-   "purl": "pkg:npm/babel-polyfill@6.26.0"
+   "purl": "pkg:npm/babel-polyfill@6.26.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -7165,25 +7172,29 @@
    "type": "library",
    "name": "execa",
    "version": "1.0.0",
-   "purl": "pkg:npm/execa@1.0.0"
+   "purl": "pkg:npm/execa@1.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "execa",
    "version": "4.1.0",
-   "purl": "pkg:npm/execa@4.1.0"
+   "purl": "pkg:npm/execa@4.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "execa",
    "version": "5.1.1",
-   "purl": "pkg:npm/execa@5.1.1"
+   "purl": "pkg:npm/execa@5.1.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "execa",
    "version": "8.0.1",
-   "purl": "pkg:npm/execa@8.0.1"
+   "purl": "pkg:npm/execa@8.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8203,13 +8214,15 @@
    "type": "library",
    "name": "graphql",
    "version": "15.9.0",
-   "purl": "pkg:npm/graphql@15.9.0"
+   "purl": "pkg:npm/graphql@15.9.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "graphql",
    "version": "16.9.0",
-   "purl": "pkg:npm/graphql@16.9.0"
+   "purl": "pkg:npm/graphql@16.9.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11791,13 +11804,15 @@
    "type": "library",
    "name": "param-case",
    "version": "3.0.4",
-   "purl": "pkg:npm/param-case@3.0.4"
+   "purl": "pkg:npm/param-case@3.0.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "param-case",
    "version": "4.0.0",
-   "purl": "pkg:npm/param-case@4.0.0"
+   "purl": "pkg:npm/param-case@4.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12313,13 +12328,15 @@
    "type": "library",
    "name": "postcss-js",
    "version": "3.0.3",
-   "purl": "pkg:npm/postcss-js@3.0.3"
+   "purl": "pkg:npm/postcss-js@3.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss-js",
    "version": "4.0.1",
-   "purl": "pkg:npm/postcss-js@4.0.1"
+   "purl": "pkg:npm/postcss-js@4.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -12631,43 +12648,50 @@
    "type": "library",
    "name": "postcss",
    "version": "4.1.16",
-   "purl": "pkg:npm/postcss@4.1.16"
+   "purl": "pkg:npm/postcss@4.1.16",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "5.2.18",
-   "purl": "pkg:npm/postcss@5.2.18"
+   "purl": "pkg:npm/postcss@5.2.18",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "6.0.23",
-   "purl": "pkg:npm/postcss@6.0.23"
+   "purl": "pkg:npm/postcss@6.0.23",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "7.0.39",
-   "purl": "pkg:npm/postcss@7.0.39"
+   "purl": "pkg:npm/postcss@7.0.39",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "8.4.24",
-   "purl": "pkg:npm/postcss@8.4.24"
+   "purl": "pkg:npm/postcss@8.4.24",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "8.4.31",
-   "purl": "pkg:npm/postcss@8.4.31"
+   "purl": "pkg:npm/postcss@8.4.31",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "postcss",
    "version": "8.4.47",
-   "purl": "pkg:npm/postcss@8.4.47"
+   "purl": "pkg:npm/postcss@8.4.47",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -14593,7 +14617,8 @@
    "type": "library",
    "name": "tailwindcss",
    "version": "3.4.14",
-   "purl": "pkg:npm/tailwindcss@3.4.14"
+   "purl": "pkg:npm/tailwindcss@3.4.14",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -15391,13 +15416,15 @@
    "type": "library",
    "name": "typography",
    "version": "0.16.21",
-   "purl": "pkg:npm/typography@0.16.21"
+   "purl": "pkg:npm/typography@0.16.21",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typography",
    "version": "0.16.24",
-   "purl": "pkg:npm/typography@0.16.24"
+   "purl": "pkg:npm/typography@0.16.24",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -15907,19 +15934,22 @@
    "type": "library",
    "name": "webpack",
    "version": "5.104.1",
-   "purl": "pkg:npm/webpack@5.104.1"
+   "purl": "pkg:npm/webpack@5.104.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "webpack",
    "version": "5.88.2",
-   "purl": "pkg:npm/webpack@5.88.2"
+   "purl": "pkg:npm/webpack@5.88.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "webpack",
    "version": "5.95.0",
-   "purl": "pkg:npm/webpack@5.95.0"
+   "purl": "pkg:npm/webpack@5.95.0",
+   "scope": "excluded"
   },
   {
    "type": "library",

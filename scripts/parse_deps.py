@@ -171,7 +171,8 @@ def parse_pnpm_lock(text):
             continue
         ver = rest.lstrip('@').split('(')[0].split('_')[0]
         if ver:
-            deps.append({'name': name, 'version': ver, 'dev': False})
+            deps.append({'name': name, 'version': ver,
+                         'dev': bool(meta.get('dev'))})
     seen, out = set(), []
     for x in deps:
         k = (x['name'], x['version'])
@@ -180,15 +181,37 @@ def parse_pnpm_lock(text):
     return out
 
 def parse_package_json_deps(text):
+    """Return (prod_names, dev_names) from package.json."""
     try:
         d = json.loads(text)
     except Exception:
-        return set()
-    names = set()
-    for k in ('dependencies', 'devDependencies', 'peerDependencies',
-              'optionalDependencies'):
-        names.update((d.get(k) or {}).keys())
-    return names
+        return set(), set()
+    prod = set()
+    for k in ('dependencies', 'peerDependencies', 'optionalDependencies'):
+        prod.update((d.get(k) or {}).keys())
+    dev = set((d.get('devDependencies') or {}).keys())
+    return prod, dev
+
+def parse_pnpm_importers(text):
+    """Return (prod_names, dev_names) across all pnpm workspace importers."""
+    try:
+        d = yaml.safe_load(text)
+    except Exception:
+        return set(), set()
+    prod, dev = set(), set()
+    imps = (d or {}).get('importers')
+    if imps:
+        entries = imps.values()
+    else:
+        # pnpm v5 single-package layout: deps at top level
+        entries = [d]
+    for imp in entries:
+        if not isinstance(imp, dict):
+            continue
+        for sect, target in (('dependencies', prod), ('optionalDependencies', prod),
+                             ('devDependencies', dev)):
+            target.update((imp.get(sect) or {}).keys())
+    return prod, dev
 
 def purl(name, version):
     if name.startswith('@'):
@@ -241,11 +264,19 @@ def process_repo(repo_dir, out_dir, lockfile, project):
     if not deps:
         return None, 'lockfile parsed to 0 deps'
 
-    # package.json at same dir for direct-dep detection
+    # package.json at same dir for direct-dep detection; dev classification:
+    # package-lock dev flag is authoritative; yarn/pnpm use devDeps names
+    # (minus names that also appear as prod deps).
     pj = os.path.join(os.path.dirname(lpath), 'package.json')
-    direct_names = parse_package_json_deps(open(pj, encoding='utf-8', errors='replace').read()) \
-        if os.path.exists(pj) else set()
-    # keep first-seen order; mark direct
+    prod_names, dev_names = (set(), set())
+    if os.path.exists(pj):
+        prod_names, dev_names = parse_package_json_deps(
+            open(pj, encoding='utf-8', errors='replace').read())
+    if lockfile == 'pnpm-lock.yaml':
+        ip, idv = parse_pnpm_importers(text)
+        prod_names |= ip
+        dev_names |= idv
+    direct_names = prod_names | dev_names
     seen = set()
     out_deps = []
     for d in deps:
@@ -254,6 +285,10 @@ def process_repo(repo_dir, out_dir, lockfile, project):
             continue
         seen.add(k)
         d['direct'] = d['name'] in direct_names
+        if lockfile == 'package-lock.json':
+            d['dev'] = bool(d.get('dev'))
+        else:
+            d['dev'] = d['name'] in dev_names and d['name'] not in prod_names
         d['purl'] = purl(d['name'], d['version'])
         out_deps.append(d)
 

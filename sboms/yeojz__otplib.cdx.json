@@ -73,7 +73,8 @@
    "type": "library",
    "name": "@codecov/bundle-analyzer",
    "version": "2.0.1",
-   "purl": "pkg:npm/@codecov%2Fbundle-analyzer@2.0.1"
+   "purl": "pkg:npm/@codecov%2Fbundle-analyzer@2.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -985,7 +986,8 @@
    "type": "library",
    "name": "@types/node",
    "version": "26.6.4",
-   "purl": "pkg:npm/@types%2Fnode@26.6.4"
+   "purl": "pkg:npm/@types%2Fnode@26.6.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1015,7 +1017,8 @@
    "type": "library",
    "name": "@vitest/coverage-v8",
    "version": "4.1.11",
-   "purl": "pkg:npm/@vitest%2Fcoverage-v8@4.1.11"
+   "purl": "pkg:npm/@vitest%2Fcoverage-v8@4.1.11",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1585,7 +1588,8 @@
    "type": "library",
    "name": "fast-check",
    "version": "4.10.2",
-   "purl": "pkg:npm/fast-check@4.10.2"
+   "purl": "pkg:npm/fast-check@4.10.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1807,7 +1811,8 @@
    "type": "library",
    "name": "lefthook",
    "version": "2.1.16",
-   "purl": "pkg:npm/lefthook@2.1.16"
+   "purl": "pkg:npm/lefthook@2.1.16",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2053,13 +2058,15 @@
    "type": "library",
    "name": "oxfmt",
    "version": "0.71.0",
-   "purl": "pkg:npm/oxfmt@0.71.0"
+   "purl": "pkg:npm/oxfmt@0.71.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "oxlint",
    "version": "1.86.0",
-   "purl": "pkg:npm/oxlint@1.86.0"
+   "purl": "pkg:npm/oxlint@1.86.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2341,13 +2348,15 @@
    "type": "library",
    "name": "tinybench",
    "version": "2.9.0",
-   "purl": "pkg:npm/tinybench@2.9.0"
+   "purl": "pkg:npm/tinybench@2.9.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "tinybench",
    "version": "6.2.0",
-   "purl": "pkg:npm/tinybench@6.2.0"
+   "purl": "pkg:npm/tinybench@6.2.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2413,7 +2422,8 @@
    "type": "library",
    "name": "tsdown",
    "version": "0.23.0",
-   "purl": "pkg:npm/tsdown@0.23.0"
+   "purl": "pkg:npm/tsdown@0.23.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2425,7 +2435,8 @@
    "type": "library",
    "name": "tsx",
    "version": "4.23.15",
-   "purl": "pkg:npm/tsx@4.23.15"
+   "purl": "pkg:npm/tsx@4.23.15",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2437,31 +2448,36 @@
    "type": "library",
    "name": "turbo",
    "version": "2.11.7",
-   "purl": "pkg:npm/turbo@2.11.7"
+   "purl": "pkg:npm/turbo@2.11.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typedoc-plugin-markdown",
    "version": "4.13.1",
-   "purl": "pkg:npm/typedoc-plugin-markdown@4.13.1"
+   "purl": "pkg:npm/typedoc-plugin-markdown@4.13.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typedoc-vitepress-theme",
    "version": "1.1.4",
-   "purl": "pkg:npm/typedoc-vitepress-theme@1.1.4"
+   "purl": "pkg:npm/typedoc-vitepress-theme@1.1.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typedoc",
    "version": "0.28.20",
-   "purl": "pkg:npm/typedoc@0.28.20"
+   "purl": "pkg:npm/typedoc@0.28.20",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typescript",
    "version": "6.0.3",
-   "purl": "pkg:npm/typescript@6.0.3"
+   "purl": "pkg:npm/typescript@6.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2551,25 +2567,29 @@
    "type": "library",
    "name": "vite",
    "version": "8.3.2",
-   "purl": "pkg:npm/vite@8.3.2"
+   "purl": "pkg:npm/vite@8.3.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitepress",
    "version": "2.0.0-alpha.20",
-   "purl": "pkg:npm/vitepress@2.0.0-alpha.20"
+   "purl": "pkg:npm/vitepress@2.0.0-alpha.20",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitest-tsconfig-paths",
    "version": "3.4.1",
-   "purl": "pkg:npm/vitest-tsconfig-paths@3.4.1"
+   "purl": "pkg:npm/vitest-tsconfig-paths@3.4.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitest",
    "version": "4.1.11",
-   "purl": "pkg:npm/vitest@4.1.11"
+   "purl": "pkg:npm/vitest@4.1.11",
+   "scope": "excluded"
   },
   {
    "type": "library",

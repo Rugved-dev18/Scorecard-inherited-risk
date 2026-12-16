@@ -157,7 +157,8 @@
    "type": "library",
    "name": "@codemirror/lang-cpp",
    "version": "6.0.1",
-   "purl": "pkg:npm/@codemirror%2Flang-cpp@6.0.1"
+   "purl": "pkg:npm/@codemirror%2Flang-cpp@6.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -169,67 +170,78 @@
    "type": "library",
    "name": "@codemirror/lang-html",
    "version": "6.1.0",
-   "purl": "pkg:npm/@codemirror%2Flang-html@6.1.0"
+   "purl": "pkg:npm/@codemirror%2Flang-html@6.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-java",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-java@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-java@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-javascript",
    "version": "6.0.2",
-   "purl": "pkg:npm/@codemirror%2Flang-javascript@6.0.2"
+   "purl": "pkg:npm/@codemirror%2Flang-javascript@6.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-json",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-json@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-json@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-lezer",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-lezer@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-lezer@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-markdown",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-markdown@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-markdown@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-php",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-php@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-php@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-python",
    "version": "6.0.1",
-   "purl": "pkg:npm/@codemirror%2Flang-python@6.0.1"
+   "purl": "pkg:npm/@codemirror%2Flang-python@6.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-rust",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-rust@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-rust@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-sql",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-sql@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-sql@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@codemirror/lang-xml",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Flang-xml@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Flang-xml@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -241,7 +253,8 @@
    "type": "library",
    "name": "@codemirror/legacy-modes",
    "version": "6.1.0",
-   "purl": "pkg:npm/@codemirror%2Flegacy-modes@6.1.0"
+   "purl": "pkg:npm/@codemirror%2Flegacy-modes@6.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -265,7 +278,8 @@
    "type": "library",
    "name": "@codemirror/theme-one-dark",
    "version": "6.0.0",
-   "purl": "pkg:npm/@codemirror%2Ftheme-one-dark@6.0.0"
+   "purl": "pkg:npm/@codemirror%2Ftheme-one-dark@6.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -535,7 +549,8 @@
    "type": "library",
    "name": "@surmon-china/libundler",
    "version": "2.3.0",
-   "purl": "pkg:npm/@surmon-china%2Flibundler@2.3.0"
+   "purl": "pkg:npm/@surmon-china%2Flibundler@2.3.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -631,13 +646,15 @@
    "type": "library",
    "name": "@typescript-eslint/eslint-plugin",
    "version": "5.30.7",
-   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.30.7"
+   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.30.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@typescript-eslint/parser",
    "version": "5.30.7",
-   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.30.7"
+   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.30.7",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -679,7 +696,8 @@
    "type": "library",
    "name": "@vitejs/plugin-vue",
    "version": "3.0.1",
-   "purl": "pkg:npm/@vitejs%2Fplugin-vue@3.0.1"
+   "purl": "pkg:npm/@vitejs%2Fplugin-vue@3.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -745,7 +763,8 @@
    "type": "library",
    "name": "@vue/test-utils",
    "version": "2.0.2",
-   "purl": "pkg:npm/@vue%2Ftest-utils@2.0.2"
+   "purl": "pkg:npm/@vue%2Ftest-utils@2.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -961,7 +980,8 @@
    "type": "library",
    "name": "c8",
    "version": "7.12.0",
-   "purl": "pkg:npm/c8@7.12.0"
+   "purl": "pkg:npm/c8@7.12.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1483,13 +1503,15 @@
    "type": "library",
    "name": "eslint-config-prettier",
    "version": "8.5.0",
-   "purl": "pkg:npm/eslint-config-prettier@8.5.0"
+   "purl": "pkg:npm/eslint-config-prettier@8.5.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint-plugin-prettier",
    "version": "4.2.1",
-   "purl": "pkg:npm/eslint-plugin-prettier@4.2.1"
+   "purl": "pkg:npm/eslint-plugin-prettier@4.2.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1537,13 +1559,15 @@
    "type": "library",
    "name": "eslint",
    "version": "7.32.0",
-   "purl": "pkg:npm/eslint@7.32.0"
+   "purl": "pkg:npm/eslint@7.32.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "eslint",
    "version": "8.20.0",
-   "purl": "pkg:npm/eslint@8.20.0"
+   "purl": "pkg:npm/eslint@8.20.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2029,7 +2053,8 @@
    "type": "library",
    "name": "jsdom",
    "version": "20.0.0",
-   "purl": "pkg:npm/jsdom@20.0.0"
+   "purl": "pkg:npm/jsdom@20.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2623,7 +2648,8 @@
    "type": "library",
    "name": "prettier",
    "version": "2.7.1",
-   "purl": "pkg:npm/prettier@2.7.1"
+   "purl": "pkg:npm/prettier@2.7.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2815,7 +2841,8 @@
    "type": "library",
    "name": "sass",
    "version": "1.53.0",
-   "purl": "pkg:npm/sass@1.53.0"
+   "purl": "pkg:npm/sass@1.53.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3097,7 +3124,8 @@
    "type": "library",
    "name": "typescript",
    "version": "4.7.4",
-   "purl": "pkg:npm/typescript@4.7.4"
+   "purl": "pkg:npm/typescript@4.7.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3169,13 +3197,15 @@
    "type": "library",
    "name": "vite",
    "version": "3.0.2",
-   "purl": "pkg:npm/vite@3.0.2"
+   "purl": "pkg:npm/vite@3.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "vitest",
    "version": "0.18.1",
-   "purl": "pkg:npm/vitest@0.18.1"
+   "purl": "pkg:npm/vitest@0.18.1",
+   "scope": "excluded"
   },
   {
    "type": "library",

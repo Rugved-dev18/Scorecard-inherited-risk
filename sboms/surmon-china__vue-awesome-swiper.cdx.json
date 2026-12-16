@@ -145,7 +145,8 @@
    "type": "library",
    "name": "typescript",
    "version": "4.6.2",
-   "purl": "pkg:npm/typescript@4.6.2"
+   "purl": "pkg:npm/typescript@4.6.2",
+   "scope": "excluded"
   },
   {
    "type": "library",

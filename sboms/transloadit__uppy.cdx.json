@@ -1045,7 +1045,8 @@
    "type": "library",
    "name": "@biomejs/biome",
    "version": "2.6.6",
-   "purl": "pkg:npm/@biomejs%2Fbiome@2.6.6"
+   "purl": "pkg:npm/@biomejs%2Fbiome@2.6.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1147,7 +1148,8 @@
    "type": "library",
    "name": "@changesets/cli",
    "version": "3.0.2",
-   "purl": "pkg:npm/@changesets%2Fcli@3.0.2"
+   "purl": "pkg:npm/@changesets%2Fcli@3.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9013,7 +9015,8 @@
    "type": "library",
    "name": "mdast-comment-marker",
    "version": "3.0.0",
-   "purl": "pkg:npm/mdast-comment-marker@3.0.0"
+   "purl": "pkg:npm/mdast-comment-marker@3.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9151,7 +9154,8 @@
    "type": "library",
    "name": "mdxlint",
    "version": "1.0.0",
-   "purl": "pkg:npm/mdxlint@1.0.0"
+   "purl": "pkg:npm/mdxlint@1.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9961,7 +9965,8 @@
    "type": "library",
    "name": "npm-run-all2",
    "version": "9.1.0",
-   "purl": "pkg:npm/npm-run-all2@9.1.0"
+   "purl": "pkg:npm/npm-run-all2@9.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11605,19 +11610,22 @@
    "type": "library",
    "name": "remark-cli",
    "version": "12.0.1",
-   "purl": "pkg:npm/remark-cli@12.0.1"
+   "purl": "pkg:npm/remark-cli@12.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "remark-directive",
    "version": "3.0.1",
-   "purl": "pkg:npm/remark-directive@3.0.1"
+   "purl": "pkg:npm/remark-directive@3.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "remark-directive",
    "version": "4.0.0",
-   "purl": "pkg:npm/remark-directive@4.0.0"
+   "purl": "pkg:npm/remark-directive@4.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11629,13 +11637,15 @@
    "type": "library",
    "name": "remark-frontmatter",
    "version": "5.0.0",
-   "purl": "pkg:npm/remark-frontmatter@5.0.0"
+   "purl": "pkg:npm/remark-frontmatter@5.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "remark-gfm",
    "version": "4.0.1",
-   "purl": "pkg:npm/remark-gfm@4.0.1"
+   "purl": "pkg:npm/remark-gfm@4.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11701,7 +11711,8 @@
    "type": "library",
    "name": "remark-lint-no-undefined-references",
    "version": "5.0.2",
-   "purl": "pkg:npm/remark-lint-no-undefined-references@5.0.2"
+   "purl": "pkg:npm/remark-lint-no-undefined-references@5.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11743,7 +11754,8 @@
    "type": "library",
    "name": "remark-preset-lint-recommended",
    "version": "7.0.1",
-   "purl": "pkg:npm/remark-preset-lint-recommended@7.0.1"
+   "purl": "pkg:npm/remark-preset-lint-recommended@7.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11755,7 +11767,8 @@
    "type": "library",
    "name": "remark-retext",
    "version": "6.0.1",
-   "purl": "pkg:npm/remark-retext@6.0.1"
+   "purl": "pkg:npm/remark-retext@6.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11857,31 +11870,36 @@
    "type": "library",
    "name": "retext-english",
    "version": "5.0.0",
-   "purl": "pkg:npm/retext-english@5.0.0"
+   "purl": "pkg:npm/retext-english@5.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "retext-equality",
    "version": "7.1.0",
-   "purl": "pkg:npm/retext-equality@7.1.0"
+   "purl": "pkg:npm/retext-equality@7.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "retext-profanities",
    "version": "8.0.0",
-   "purl": "pkg:npm/retext-profanities@8.0.0"
+   "purl": "pkg:npm/retext-profanities@8.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "retext-quotes",
    "version": "6.0.2",
-   "purl": "pkg:npm/retext-quotes@6.0.2"
+   "purl": "pkg:npm/retext-quotes@6.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "retext-syntax-mentions",
    "version": "4.0.0",
-   "purl": "pkg:npm/retext-syntax-mentions@4.0.0"
+   "purl": "pkg:npm/retext-syntax-mentions@4.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13003,7 +13021,8 @@
    "type": "library",
    "name": "turbo",
    "version": "2.11.3",
-   "purl": "pkg:npm/turbo@2.11.3"
+   "purl": "pkg:npm/turbo@2.11.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13063,13 +13082,15 @@
    "type": "library",
    "name": "typescript",
    "version": "6.0.3",
-   "purl": "pkg:npm/typescript@6.0.3"
+   "purl": "pkg:npm/typescript@6.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "typescript",
    "version": "7.0.2",
-   "purl": "pkg:npm/typescript@7.0.2"
+   "purl": "pkg:npm/typescript@7.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -13153,13 +13174,15 @@
    "type": "library",
    "name": "unified-message-control",
    "version": "5.0.0",
-   "purl": "pkg:npm/unified-message-control@5.0.0"
+   "purl": "pkg:npm/unified-message-control@5.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "unified",
    "version": "11.0.5",
-   "purl": "pkg:npm/unified@11.0.5"
+   "purl": "pkg:npm/unified@11.0.5",
+   "scope": "excluded"
   },
   {
    "type": "library",

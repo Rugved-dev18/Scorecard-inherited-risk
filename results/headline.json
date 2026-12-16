@@ -1,9 +1,40 @@
 {
- "n_high_projects": 10,
- "n_with_inherited_risk": 10,
- "pct": 100.0,
- "n_with_high_crit_vuln_dep": 4,
- "pct_with_high_crit_vuln_dep": 40.0,
- "n_with_dep_scorecard_below_4": 10,
- "pct_with_dep_scorecard_below_4": 100.0
+ "headline": {
+  "n_high_projects": 10,
+  "pct_with_high_crit_vuln_dep": 40.0,
+  "pct_with_high_crit_vuln_dep_runtime": 40.0,
+  "pct_with_any_dep_below_4": 100.0,
+  "pct_with_any_dep_below_5": 100.0,
+  "pct_inherited_risk": 100.0,
+  "pct_inherited_risk_runtime": 90.0,
+  "median_pct_below_4_hi": 0.4093900481540931,
+  "median_pct_below_5_hi": 0.5310313327852381
+ },
+ "headline_excl_lowcov": {
+  "n_high_projects": 6,
+  "pct_with_high_crit_vuln_dep": 33.33333333333333,
+  "pct_with_high_crit_vuln_dep_runtime": 33.33333333333333,
+  "pct_with_any_dep_below_4": 100.0,
+  "pct_with_any_dep_below_5": 100.0,
+  "pct_inherited_risk": 100.0,
+  "pct_inherited_risk_runtime": 100.0,
+  "median_pct_below_4_hi": 0.4175259366467463,
+  "median_pct_below_5_hi": 0.5235970677033104
+ },
+ "low_coverage_projects": [
+  "yeojz/otplib",
+  "texaryn/ajsf",
+  "fetch-kit/ffetch",
+  "openwallet-foundation-labs/identity-common-ts",
+  "expo/expo",
+  "slidevjs/slidev",
+  "vueuse/vueuse",
+  "unlayer/react-email-editor"
+ ],
+ "unscored_dep_reasons": {
+  "no_repo": 552,
+  "repo_no_scorecard": 8251
+ },
+ "unscored_scoped_share": 0.4666590934908554,
+ "unscored_total": 8803
 }

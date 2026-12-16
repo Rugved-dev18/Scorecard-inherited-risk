@@ -25,7 +25,8 @@
    "type": "library",
    "name": "@babel/core",
    "version": "7.18.6",
-   "purl": "pkg:npm/@babel%2Fcore@7.18.6"
+   "purl": "pkg:npm/@babel%2Fcore@7.18.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -589,7 +590,8 @@
    "type": "library",
    "name": "@babel/preset-env",
    "version": "7.18.6",
-   "purl": "pkg:npm/@babel%2Fpreset-env@7.18.6"
+   "purl": "pkg:npm/@babel%2Fpreset-env@7.18.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -601,7 +603,8 @@
    "type": "library",
    "name": "@babel/preset-typescript",
    "version": "7.18.6",
-   "purl": "pkg:npm/@babel%2Fpreset-typescript@7.18.6"
+   "purl": "pkg:npm/@babel%2Fpreset-typescript@7.18.6",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1255,31 +1258,36 @@
    "type": "library",
    "name": "@rollup/plugin-babel",
    "version": "5.3.1",
-   "purl": "pkg:npm/@rollup%2Fplugin-babel@5.3.1"
+   "purl": "pkg:npm/@rollup%2Fplugin-babel@5.3.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@rollup/plugin-commonjs",
    "version": "22.0.1",
-   "purl": "pkg:npm/@rollup%2Fplugin-commonjs@22.0.1"
+   "purl": "pkg:npm/@rollup%2Fplugin-commonjs@22.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@rollup/plugin-node-resolve",
    "version": "13.3.0",
-   "purl": "pkg:npm/@rollup%2Fplugin-node-resolve@13.3.0"
+   "purl": "pkg:npm/@rollup%2Fplugin-node-resolve@13.3.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@rollup/plugin-replace",
    "version": "4.0.0",
-   "purl": "pkg:npm/@rollup%2Fplugin-replace@4.0.0"
+   "purl": "pkg:npm/@rollup%2Fplugin-replace@4.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@rollup/plugin-yaml",
    "version": "3.1.0",
-   "purl": "pkg:npm/@rollup%2Fplugin-yaml@3.1.0"
+   "purl": "pkg:npm/@rollup%2Fplugin-yaml@3.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1339,7 +1347,8 @@
    "type": "library",
    "name": "@types/node",
    "version": "18.0.3",
-   "purl": "pkg:npm/@types%2Fnode@18.0.3"
+   "purl": "pkg:npm/@types%2Fnode@18.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -1363,13 +1372,15 @@
    "type": "library",
    "name": "@typescript-eslint/eslint-plugin",
    "version": "5.30.5",
-   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.30.5"
+   "purl": "pkg:npm/@typescript-eslint%2Feslint-plugin@5.30.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "@typescript-eslint/parser",
    "version": "5.30.5",
-   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.30.5"
+   "purl": "pkg:npm/@typescript-eslint%2Fparser@5.30.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2353,13 +2364,15 @@
    "type": "library",
    "name": "esbuild-plugin-d.ts",
    "version": "1.1.0",
-   "purl": "pkg:npm/esbuild-plugin-d.ts@1.1.0"
+   "purl": "pkg:npm/esbuild-plugin-d.ts@1.1.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "esbuild-plugin-yaml",
    "version": "0.0.1",
-   "purl": "pkg:npm/esbuild-plugin-yaml@0.0.1"
+   "purl": "pkg:npm/esbuild-plugin-yaml@0.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2389,7 +2402,8 @@
    "type": "library",
    "name": "esbuild",
    "version": "0.14.48",
-   "purl": "pkg:npm/esbuild@0.14.48"
+   "purl": "pkg:npm/esbuild@0.14.48",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2443,7 +2457,8 @@
    "type": "library",
    "name": "eslint",
    "version": "8.19.0",
-   "purl": "pkg:npm/eslint@8.19.0"
+   "purl": "pkg:npm/eslint@8.19.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -2509,19 +2524,22 @@
    "type": "library",
    "name": "execa",
    "version": "1.0.0",
-   "purl": "pkg:npm/execa@1.0.0"
+   "purl": "pkg:npm/execa@1.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "execa",
    "version": "4.0.2",
-   "purl": "pkg:npm/execa@4.0.2"
+   "purl": "pkg:npm/execa@4.0.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "execa",
    "version": "5.1.1",
-   "purl": "pkg:npm/execa@5.1.1"
+   "purl": "pkg:npm/execa@5.1.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3391,7 +3409,8 @@
    "type": "library",
    "name": "lerna",
    "version": "5.1.8",
-   "purl": "pkg:npm/lerna@5.1.8"
+   "purl": "pkg:npm/lerna@5.1.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -3907,7 +3926,8 @@
    "type": "library",
    "name": "npm-run-all",
    "version": "4.1.5",
-   "purl": "pkg:npm/npm-run-all@4.1.5"
+   "purl": "pkg:npm/npm-run-all@4.1.5",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4555,25 +4575,29 @@
    "type": "library",
    "name": "rollup-plugin-dts",
    "version": "4.2.2",
-   "purl": "pkg:npm/rollup-plugin-dts@4.2.2"
+   "purl": "pkg:npm/rollup-plugin-dts@4.2.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "rollup-plugin-typescript2",
    "version": "0.32.1",
-   "purl": "pkg:npm/rollup-plugin-typescript2@0.32.1"
+   "purl": "pkg:npm/rollup-plugin-typescript2@0.32.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "rollup-plugin-uglify",
    "version": "6.0.4",
-   "purl": "pkg:npm/rollup-plugin-uglify@6.0.4"
+   "purl": "pkg:npm/rollup-plugin-uglify@6.0.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "rollup",
    "version": "2.76.0",
-   "purl": "pkg:npm/rollup@2.76.0"
+   "purl": "pkg:npm/rollup@2.76.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4651,7 +4675,8 @@
    "type": "library",
    "name": "serve",
    "version": "13.0.4",
-   "purl": "pkg:npm/serve@13.0.4"
+   "purl": "pkg:npm/serve@13.0.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -5155,7 +5180,8 @@
    "type": "library",
    "name": "typescript",
    "version": "4.7.4",
-   "purl": "pkg:npm/typescript@4.7.4"
+   "purl": "pkg:npm/typescript@4.7.4",
+   "scope": "excluded"
   },
   {
    "type": "library",

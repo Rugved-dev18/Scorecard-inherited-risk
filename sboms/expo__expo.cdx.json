@@ -895,7 +895,8 @@
    "type": "library",
    "name": "@changesets/cli",
    "version": "3.0.3",
-   "purl": "pkg:npm/@changesets%2Fcli@3.0.3"
+   "purl": "pkg:npm/@changesets%2Fcli@3.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -925,7 +926,8 @@
    "type": "library",
    "name": "@changesets/get-github-info",
    "version": "1.0.1",
-   "purl": "pkg:npm/@changesets%2Fget-github-info@1.0.1"
+   "purl": "pkg:npm/@changesets%2Fget-github-info@1.0.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4045,7 +4047,8 @@
    "type": "library",
    "name": "@types/jest",
    "version": "30.0.0",
-   "purl": "pkg:npm/@types%2Fjest@30.0.0"
+   "purl": "pkg:npm/@types%2Fjest@30.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4135,7 +4138,8 @@
    "type": "library",
    "name": "@types/node",
    "version": "22.20.1",
-   "purl": "pkg:npm/@types%2Fnode@22.20.1"
+   "purl": "pkg:npm/@types%2Fnode@22.20.1",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4243,7 +4247,8 @@
    "type": "library",
    "name": "@types/react",
    "version": "19.3.0",
-   "purl": "pkg:npm/@types%2Freact@19.3.0"
+   "purl": "pkg:npm/@types%2Freact@19.3.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -4633,7 +4638,8 @@
    "type": "library",
    "name": "@vercel/ncc",
    "version": "0.38.4",
-   "purl": "pkg:npm/@vercel%2Fncc@0.38.4"
+   "purl": "pkg:npm/@vercel%2Fncc@0.38.4",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8407,7 +8413,8 @@
    "type": "library",
    "name": "jest",
    "version": "30.5.2",
-   "purl": "pkg:npm/jest@30.5.2"
+   "purl": "pkg:npm/jest@30.5.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8473,7 +8480,8 @@
    "type": "library",
    "name": "jsc-android",
    "version": "250231.0.0",
-   "purl": "pkg:npm/jsc-android@250231.0.0"
+   "purl": "pkg:npm/jsc-android@250231.0.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -8749,7 +8757,8 @@
    "type": "library",
    "name": "lint-staged",
    "version": "17.0.8",
-   "purl": "pkg:npm/lint-staged@17.0.8"
+   "purl": "pkg:npm/lint-staged@17.0.8",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -9787,13 +9796,15 @@
    "type": "library",
    "name": "oxfmt",
    "version": "0.55.0",
-   "purl": "pkg:npm/oxfmt@0.55.0"
+   "purl": "pkg:npm/oxfmt@0.55.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
    "name": "oxlint",
    "version": "1.79.0",
-   "purl": "pkg:npm/oxlint@1.79.0"
+   "purl": "pkg:npm/oxlint@1.79.0",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11815,7 +11826,8 @@
    "type": "library",
    "name": "ts-node",
    "version": "10.9.2",
-   "purl": "pkg:npm/ts-node@10.9.2"
+   "purl": "pkg:npm/ts-node@10.9.2",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11839,7 +11851,8 @@
    "type": "library",
    "name": "turbo",
    "version": "2.10.12",
-   "purl": "pkg:npm/turbo@2.10.12"
+   "purl": "pkg:npm/turbo@2.10.12",
+   "scope": "excluded"
   },
   {
    "type": "library",
@@ -11923,7 +11936,8 @@
    "type": "library",
    "name": "typescript",
    "version": "6.0.3",
-   "purl": "pkg:npm/typescript@6.0.3"
+   "purl": "pkg:npm/typescript@6.0.3",
+   "scope": "excluded"
   },
   {
    "type": "library",
